@@ -1,0 +1,16 @@
+{
+  "name": "yicai-space-dashboard",
+  "version": "1.0.0",
+  "description": "异彩空间 · 自媒体每日发布与数据反馈动态看板（Obsidian + Google Drive 单一数据源驱动）",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "sync": "node scripts/sync-from-vault.mjs",
+    "thumbs": "powershell -ExecutionPolicy Bypass -File scripts/build-thumbs.ps1",
+    "serve": "node scripts/serve.mjs",
+    "check": "node --check scripts/sync-from-vault.mjs && node --check js/charts.js && node --check js/app.js && node --check scripts/serve.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
