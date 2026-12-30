@@ -296,7 +296,7 @@ function extractHighlightsFromReview(body) {
   const creatorDayMatch = body.match(/创作第\s*\*{0,2}(\d+)\*{0,2}\s*天/);
   const totalWorksMatch = body.match(/(?:共|总数突破?)\s*\*{0,2}(\d+)\*{0,2}\s*条/);
   const levelMatch = body.match(/当前等级\s*\*{0,2}([^*\s｜|]+)\*{0,2}/);
-  const medalMatches = [...body.matchAll(/【([^】]{2,12})】/g)].map((m) => m[1]);
+  const medalMatches = [...body.matchAll(/【([^】]{2,8})】\s*(?:专属)?勋章/g)].map((m) => m[1]);
   const zhihuScoreMatch = body.match(/创作分\s*(?:升至)?\s*\*{0,2}([\d,]+)\*{0,2}/);
   const bonusMatches = [...body.matchAll(/\+(\d+)\s*额外流量奖励|带来\s*\*{0,2}(\d+)\s*额外流量奖励/g)];
   const bonusTotal = bonusMatches.reduce((acc, m) => acc + toNum(m[1] || m[2]), 0);
@@ -305,7 +305,7 @@ function extractHighlightsFromReview(body) {
     creatorDay: creatorDayMatch ? Number(creatorDayMatch[1]) : null,
     totalPlatformWorks: totalWorksMatch ? Number(totalWorksMatch[1]) : null,
     authorLevel: levelMatch ? levelMatch[1] : null,
-    medals: medalMatches.filter((m) => !/^(注意|提示|重点|重要|结论|待办)$/.test(m)),
+    medals: medalMatches,
     zhihuScore: zhihuScoreMatch ? toNum(zhihuScoreMatch[1]) : null,
     bonusTraffic: bonusTotal || 0,
   };
