@@ -2,11 +2,11 @@
   "meta": {
     "brand": "异彩空间",
     "tagline": "西哲逻辑拆解 × 东方儒释道精神托举 · 强共鸣现实故事馆",
-    "generatedAt": "2026-12-29T22:06:11.318Z",
+    "generatedAt": "2026-12-30T13:27:42.015Z",
     "dataSource": "Obsidian + Google Drive 单一数据源",
     "dateRange": {
       "start": "2026-12-02",
-      "end": "2026-12-29"
+      "end": "2026-12-30"
     },
     "platforms": {
       "active": [
@@ -21,16 +21,18 @@
       ]
     },
     "creator": {
-      "creatorDay": 23,
-      "totalPlatformWorks": 52,
+      "creatorDay": 24,
+      "totalPlatformWorks": 54,
       "authorLevel": "成长作者",
       "medals": [
-        "流量捕手"
+        "流量捕手",
+        "39岁被裁员…",
+        "妙笔生花"
       ],
       "zhihuPeakScore": 1479,
       "totalBonusTraffic": 52,
-      "activeStreakDays": 18,
-      "totalPublishDays": 21,
+      "activeStreakDays": 19,
+      "totalPublishDays": 22,
       "targetLevel": "潜力作者",
       "bonusEvents": [
         {
@@ -42,28 +44,28 @@
     }
   },
   "kpis": {
-    "totalDrafts": 36,
-    "publishedDrafts": 35,
+    "totalDrafts": 37,
+    "publishedDrafts": 36,
     "failedDrafts": 1,
-    "totalMaterials": 44,
-    "totalReviews": 21,
-    "uniqueTrackedWorks": 27,
+    "totalMaterials": 46,
+    "totalReviews": 22,
+    "uniqueTrackedWorks": 29,
     "nonAutoExcluded": 3,
-    "uniqueImpressions": 24424,
-    "uniqueReads": 142,
-    "uniqueLikes": 22,
-    "uniqueComments": 94,
-    "overallCtr": 0.58,
+    "uniqueImpressions": 26907,
+    "uniqueReads": 164,
+    "uniqueLikes": 29,
+    "uniqueComments": 107,
+    "overallCtr": 0.61,
     "latest72h": {
-      "date": "2026-12-29",
-      "impressions": 5783,
-      "reads": 41,
-      "likes": 2,
-      "comments": 25,
-      "conclusion": "1) 今日 12-29 双件套全自动直发完成：《悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼》（20:40 秒过审已发布，3,168 字 + 2 张 16:9 无字电影感配图，pgc_id: 7724704853334753855，tuwen_wtt_trans_flag: 0）与定制活动微头条（20:43 审核中，挂接 #冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此# 4 个官方实体话题，开启配乐）；2) 近 72h+ 核心作品（12-25 ~ 12-29，不含非自动短句）累计展现 5,783 / 阅读 41 / 点赞 2 / 评论 25：其中 12-26 定制微头条持续走高至 1,642 展现 / 30 阅读 / 2 赞 / 20 评论（CTR 1.83%），12-25 长文涨至 1,304 展现 / 7 阅读，12-25 微头条涨至 1,296 展现 / 4 阅读 / 3 评论（满 72h 归档）；12-27 长文与微头条分别涨至 596 和 605 展现（2 评）；12-28 夫妻篇长文初起量 315 展现；3) 账号进入创作第 23 天，总作品突破 52 条，仍处于成长作者冲刺潜力作者阶段；12-29 评论管理页核查近期高共鸣评论（MxTse、寻味拾趣、空气，橘子味的、哈哈记等）均已完成回复，无漏回新评。"
+      "date": "2026-12-30",
+      "impressions": 5644,
+      "reads": 52,
+      "likes": 9,
+      "comments": 35,
+      "conclusion": "1) 今日 12-30 双件套全自动直发并双双秒过审已发布：《撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防》（21:05 已发布，2,910 字 + 2 张 1280×720 电影感无字场景图，pgc_id: 7725082321828856374）与定制活动微头条（21:09 已发布，317 字 + 1 张坡上推车图 + 开启配乐 + 5 个官方实体话题 #冬日生活打卡季# #在头条看见彼此# #记录我的2026# #2026头条年度报告# #大彻大悟#，承接 12-30 15:18 官方专属流量福利邀约 #人在什么情况下才能大彻大悟#）；2) 12-29 退休老友微头条强势起量，不到 24h 获 1,371 展现 / 21 阅读 / 7 点赞 / 13 评论（CTR 1.53%）；12-26 卖包子微头条涨至 1,847 展现 / 30 阅读 / 2 赞 / 20 评论（满 72h 归档）；近 72h+ 核心作品（12-26~12-30，不含非自动短句）累计展现 5,644 / 阅读 52 / 点赞 9 / 评论 35；3) 今日新增系统通知获授【妙笔生花】专属勋章；通过 MCP 原生 fill + click 温暖回复 12-29 微头条 4 条高共鸣评论（安静学知识、云儿在等你、溪畔聆听流水者、芋泥泡芙），全部核验 code: 0、零同步转发短微头条。"
     },
     "platformBreakdown": {
-      "今日头条": 21,
+      "今日头条": 22,
       "知乎": 12,
       "小红书": 3
     },
@@ -85,30 +87,30 @@
     },
     "topByCtr": {
       "title": "39岁被裁员后，孙鹏飞躲在父亲的早餐摊揉面……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
-      "ctr": 1.83,
-      "impressions": 1642,
+      "ctr": 1.62,
+      "impressions": 1847,
       "reads": 30,
       "publishDate": "2026-12-26",
       "workType": "定制微头条"
     },
     "formatComparison": {
       "micro": {
-        "count": 13,
-        "impressions": 13640,
-        "reads": 118,
-        "likes": 19,
-        "comments": 94,
-        "avgImpressions": 1136.67,
-        "avgComments": 7.83,
-        "ctr": 0.87
+        "count": 14,
+        "impressions": 15425,
+        "reads": 139,
+        "likes": 26,
+        "comments": 107,
+        "avgImpressions": 1186.54,
+        "avgComments": 8.23,
+        "ctr": 0.9
       },
       "long": {
-        "count": 14,
-        "impressions": 10784,
-        "reads": 24,
+        "count": 15,
+        "impressions": 11482,
+        "reads": 25,
         "likes": 3,
         "comments": 0,
-        "avgImpressions": 829.54,
+        "avgImpressions": 820.14,
         "avgComments": 0,
         "ctr": 0.22
       }
@@ -121,10 +123,10 @@
         "avgComments": 8.63
       },
       "v4Micro": {
-        "count": 4,
-        "avgImpressions": 887.5,
-        "avgReads": 8.5,
-        "avgComments": 6.25
+        "count": 5,
+        "avgImpressions": 1067,
+        "avgReads": 11,
+        "avgComments": 7.6
       },
       "v3Long": {
         "count": 9,
@@ -133,9 +135,9 @@
         "avgComments": 0
       },
       "v4Long": {
-        "count": 4,
-        "avgImpressions": 558.25,
-        "avgReads": 1.75,
+        "count": 5,
+        "avgImpressions": 586.2,
+        "avgReads": 1.6,
         "avgComments": 0
       }
     }
@@ -183,6 +185,10 @@
     },
     {
       "name": "岁末焦虑",
+      "count": 2
+    },
+    {
+      "name": "大彻大悟",
       "count": 2
     },
     {
@@ -252,13 +258,37 @@
     {
       "name": "选择之悔",
       "count": 1
+    },
+    {
+      "name": "体面焦虑",
+      "count": 1
+    },
+    {
+      "name": "老友真相",
+      "count": 1
+    },
+    {
+      "name": "夫妻共苦",
+      "count": 1
+    },
+    {
+      "name": "跨年寒潮",
+      "count": 1
+    },
+    {
+      "name": "人间清醒",
+      "count": 1
+    },
+    {
+      "name": "普通人烟火",
+      "count": 1
     }
   ],
   "philosophers": [
     {
       "name": "佛学·缘起",
       "group": "佛学",
-      "count": 19,
+      "count": 20,
       "dates": [
         "2026-12-02",
         "2026-12-07",
@@ -278,13 +308,14 @@
         "2026-12-26",
         "2026-12-27",
         "2026-12-28",
-        "2026-12-29"
+        "2026-12-29",
+        "2026-12-30"
       ]
     },
     {
       "name": "庄子",
       "group": "儒道",
-      "count": 18,
+      "count": 19,
       "dates": [
         "2026-12-02",
         "2026-12-03",
@@ -303,13 +334,14 @@
         "2026-12-21",
         "2026-12-21",
         "2026-12-23",
-        "2026-12-26"
+        "2026-12-26",
+        "2026-12-30"
       ]
     },
     {
       "name": "老子/道家",
       "group": "儒道",
-      "count": 14,
+      "count": 15,
       "dates": [
         "2026-12-03",
         "2026-12-05",
@@ -324,13 +356,14 @@
         "2026-12-23",
         "2026-12-24",
         "2026-12-26",
-        "2026-12-28"
+        "2026-12-28",
+        "2026-12-30"
       ]
     },
     {
       "name": "佛学·无常",
       "group": "佛学",
-      "count": 12,
+      "count": 13,
       "dates": [
         "2026-12-02",
         "2026-12-12",
@@ -343,7 +376,8 @@
         "2026-12-21",
         "2026-12-23",
         "2026-12-24",
-        "2026-12-25"
+        "2026-12-25",
+        "2026-12-30"
       ]
     },
     {
@@ -411,6 +445,17 @@
       ]
     },
     {
+      "name": "福柯",
+      "group": "西哲",
+      "count": 4,
+      "dates": [
+        "2026-12-12",
+        "2026-12-21",
+        "2026-12-21",
+        "2026-12-30"
+      ]
+    },
+    {
       "name": "萨特",
       "group": "西哲",
       "count": 4,
@@ -450,16 +495,6 @@
         "2026-12-04",
         "2026-12-20",
         "2026-12-20"
-      ]
-    },
-    {
-      "name": "福柯",
-      "group": "西哲",
-      "count": 3,
-      "dates": [
-        "2026-12-12",
-        "2026-12-21",
-        "2026-12-21"
       ]
     },
     {
@@ -702,6 +737,11 @@
       "story": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
       "theme": "2026-12-29 · v4.0 老友悔棋与选择重估篇",
       "quote": "人老了最怕复盘，一复盘就觉得当年那枚车掉错了地方。其实你手里当时就那么几张牌，能把一家人安安稳稳带到今天，这一局就没白走。"
+    },
+    {
+      "story": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
+      "theme": "2026-12-30 · v4.0 中年老友双线死撑与大彻大悟篇",
+      "quote": "人最累的，不是推着沉车上坡，是推车还要躲人。面子这件厚棉袄脱一脱，风是冷一点，手脚倒能伸开了。"
     }
   ],
   "dailyTrend": [
@@ -848,6 +888,15 @@
       "likes": 2,
       "comments": 25,
       "conclusion": "1) 今日 12-29 双件套全自动直发完成：《悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼》（20:40 秒过审已发布，3,168 字 + 2 张 16:9 无字电影感配图，pgc_id: 7724704853334753855，tuwen_wtt_trans_flag: 0）与定制活动微头条（20:43 审核中，挂接 #冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此# 4 个官方实体话题，开启配乐）；2) 近 72h+ 核心作品（12-25 ~ 12-29，不含非自动短句）累计展现 5,783 / 阅读 41 / 点赞 2 / 评论 25：其中 12-26 定制微头条持续走高至 1,642 展现 / 30 阅读 / 2 赞 / 20 评论（CTR 1.83%），12-25 长文涨至 1,304 展现 / 7 阅读，12-25 微头条涨至 1,296 展现 / 4 阅读 / 3 评论（满 72h 归档）；12-27 长文与微头条分别涨至 596 和 605 展现（2 评）；12-28 夫妻篇长文初起量 315 展现；3) 账号进入创作第 23 天，总作品突破 52 条，仍处于成长作者冲刺潜力作者阶段；12-29 评论管理页核查近期高共鸣评论（MxTse、寻味拾趣、空气，橘子味的、哈哈记等）均已完成回复，无漏回新评。"
+    },
+    {
+      "date": "2026-12-30",
+      "platform": "今日头条",
+      "impressions": 5644,
+      "reads": 52,
+      "likes": 9,
+      "comments": 35,
+      "conclusion": "1) 今日 12-30 双件套全自动直发并双双秒过审已发布：《撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防》（21:05 已发布，2,910 字 + 2 张 1280×720 电影感无字场景图，pgc_id: 7725082321828856374）与定制活动微头条（21:09 已发布，317 字 + 1 张坡上推车图 + 开启配乐 + 5 个官方实体话题 #冬日生活打卡季# #在头条看见彼此# #记录我的2026# #2026头条年度报告# #大彻大悟#，承接 12-30 15:18 官方专属流量福利邀约 #人在什么情况下才能大彻大悟#）；2) 12-29 退休老友微头条强势起量，不到 24h 获 1,371 展现 / 21 阅读 / 7 点赞 / 13 评论（CTR 1.53%）；12-26 卖包子微头条涨至 1,847 展现 / 30 阅读 / 2 赞 / 20 评论（满 72h 归档）；近 72h+ 核心作品（12-26~12-30，不含非自动短句）累计展现 5,644 / 阅读 52 / 点赞 9 / 评论 35；3) 今日新增系统通知获授【妙笔生花】专属勋章；通过 MCP 原生 fill + click 温暖回复 12-29 微头条 4 条高共鸣评论（安静学知识、云儿在等你、溪畔聆听流水者、芋泥泡芙），全部核验 code: 0、零同步转发短微头条。"
     }
   ],
   "calendar": [
@@ -1224,7 +1273,7 @@
           "id": "2026-12-26-今日头条"
         }
       ],
-      "impressions": 1660,
+      "impressions": 1869,
       "comments": 20,
       "materials": 2
     },
@@ -1238,7 +1287,7 @@
           "id": "2026-12-27-今日头条"
         }
       ],
-      "impressions": 1201,
+      "impressions": 1637,
       "comments": 2,
       "materials": 2
     },
@@ -1252,7 +1301,7 @@
           "id": "2026-12-28-今日头条"
         }
       ],
-      "impressions": 322,
+      "impressions": 556,
       "comments": 0,
       "materials": 2
     },
@@ -1266,6 +1315,20 @@
           "id": "2026-12-29-今日头条"
         }
       ],
+      "impressions": 1604,
+      "comments": 13,
+      "materials": 2
+    },
+    {
+      "date": "2026-12-30",
+      "posts": [
+        {
+          "title": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
+          "platform": "今日头条",
+          "status": "已发布",
+          "id": "2026-12-30-今日头条"
+        }
+      ],
       "impressions": 0,
       "comments": 0,
       "materials": 2
@@ -1273,26 +1336,26 @@
   ],
   "trackedWorks": [
     {
-      "key": "tt:2026-12-29:micro",
+      "key": "tt:2026-12-30:micro",
       "platform": "今日头条",
-      "reviewDate": "2026-12-29",
-      "publishDate": "2026-12-29",
-      "publishTime": "20:43",
+      "reviewDate": "2026-12-30",
+      "publishDate": "2026-12-30",
+      "publishTime": "21:09",
       "workType": "定制微头条",
       "isNonAuto": false,
-      "title": "“跟我干就保证挣钱？店关了，儿子离了……”（#冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此#）",
-      "fullTitle": "“跟我干就保证挣钱？店关了，儿子离了……”（#冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此#）",
+      "title": "“你表弟啥时候卖春联了？这货昨儿还是你赊回来的！”……（5 实体话题 + 开启配乐）",
+      "fullTitle": "“你表弟啥时候卖春联了？这货昨儿还是你赊回来的！”……（5 实体话题 + 开启配乐）",
       "url": "",
       "impressions": 0,
       "reads": 0,
       "likes": 0,
       "comments": 0,
       "ctr": 0,
-      "status": "审核中 · 首发 · 创作活动 · 开启配乐",
+      "status": "已发布（秒过审） · 首发 · 创作活动",
       "source": "table",
       "history": [
         {
-          "reviewDate": "2026-12-29",
+          "reviewDate": "2026-12-30",
           "impressions": 0,
           "reads": 0,
           "likes": 0,
@@ -1301,9 +1364,72 @@
       ]
     },
     {
+      "key": "tt:2026-12-30:long",
+      "platform": "今日头条",
+      "reviewDate": "2026-12-30",
+      "publishDate": "2026-12-30",
+      "publishTime": "21:05",
+      "workType": "深度长文",
+      "isNonAuto": false,
+      "title": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
+      "fullTitle": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
+      "url": "https://www.toutiao.com/item/7725082321828856374/",
+      "impressions": 0,
+      "reads": 0,
+      "likes": 0,
+      "comments": 0,
+      "ctr": 0,
+      "status": "已发布（秒过审） · 首发 · pgc_id: 7725082321828856374",
+      "source": "table",
+      "history": [
+        {
+          "reviewDate": "2026-12-30",
+          "impressions": 0,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "key": "tt:2026-12-29:micro",
+      "platform": "今日头条",
+      "reviewDate": "2026-12-30",
+      "publishDate": "2026-12-29",
+      "publishTime": "20:43",
+      "workType": "定制微头条",
+      "isNonAuto": false,
+      "title": "“跟我干就保证挣钱？店关了，儿子离了……”（#冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此#）",
+      "fullTitle": "“跟我干就保证挣钱？店关了，儿子离了……”（#冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此#）",
+      "url": "",
+      "impressions": 1371,
+      "reads": 21,
+      "likes": 7,
+      "comments": 13,
+      "ctr": 1.53,
+      "status": "已发布 · 首发 · 创作活动（CTR 1.53% · 爆评起量）",
+      "source": "table",
+      "history": [
+        {
+          "reviewDate": "2026-12-29",
+          "impressions": 0,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "reviewDate": "2026-12-30",
+          "impressions": 1371,
+          "reads": 21,
+          "likes": 7,
+          "comments": 13
+        }
+      ]
+    },
+    {
       "key": "tt:2026-12-29:long",
       "platform": "今日头条",
-      "reviewDate": "2026-12-29",
+      "reviewDate": "2026-12-30",
       "publishDate": "2026-12-29",
       "publishTime": "20:40",
       "workType": "深度长文",
@@ -1311,17 +1437,24 @@
       "title": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
       "fullTitle": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
       "url": "https://www.toutiao.com/item/7724704853334753855/",
-      "impressions": 0,
+      "impressions": 233,
       "reads": 0,
       "likes": 0,
       "comments": 0,
       "ctr": 0,
-      "status": "已发布（秒过审） · 首发 · pgc_id: 7724704853334753855",
+      "status": "已发布 · 首发",
       "source": "table",
       "history": [
         {
           "reviewDate": "2026-12-29",
           "impressions": 0,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "reviewDate": "2026-12-30",
+          "impressions": 233,
           "reads": 0,
           "likes": 0,
           "comments": 0
@@ -1331,7 +1464,7 @@
     {
       "key": "tt:2026-12-28:micro",
       "platform": "今日头条",
-      "reviewDate": "2026-12-29",
+      "reviewDate": "2026-12-30",
       "publishDate": "2026-12-28",
       "publishTime": "20:47",
       "workType": "定制微头条",
@@ -1339,7 +1472,7 @@
       "title": "“汤凉成这样，你这叫留饭？”……（#给自己一句话# #冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "fullTitle": "“汤凉成这样，你这叫留饭？”……（#给自己一句话# #冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "url": "",
-      "impressions": 7,
+      "impressions": 10,
       "reads": 0,
       "likes": 0,
       "comments": 0,
@@ -1360,13 +1493,20 @@
           "reads": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "reviewDate": "2026-12-30",
+          "impressions": 10,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
     {
       "key": "tt:2026-12-28:long",
       "platform": "今日头条",
-      "reviewDate": "2026-12-29",
+      "reviewDate": "2026-12-30",
       "publishDate": "2026-12-28",
       "publishTime": "20:44",
       "workType": "深度长文",
@@ -1374,11 +1514,11 @@
       "title": "熬夜拿三年大单回家汤凉了，吵完看见丈夫后腰，她红了眼",
       "fullTitle": "熬夜拿三年大单回家汤凉了，吵完看见丈夫后腰，她红了眼",
       "url": "https://www.toutiao.com/item/7724334786730279466/",
-      "impressions": 315,
-      "reads": 0,
+      "impressions": 546,
+      "reads": 1,
       "likes": 0,
       "comments": 0,
-      "ctr": 0,
+      "ctr": 0.18,
       "status": "已发布 · 首发",
       "source": "table",
       "history": [
@@ -1395,13 +1535,20 @@
           "reads": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "reviewDate": "2026-12-30",
+          "impressions": 546,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
     {
       "key": "tt:2026-12-27:micro",
       "platform": "今日头条",
-      "reviewDate": "2026-12-29",
+      "reviewDate": "2026-12-30",
       "publishDate": "2026-12-27",
       "publishTime": "23:03",
       "workType": "定制微头条",
@@ -1409,7 +1556,7 @@
       "title": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "fullTitle": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "url": "",
-      "impressions": 605,
+      "impressions": 811,
       "reads": 0,
       "likes": 0,
       "comments": 2,
@@ -1437,13 +1584,20 @@
           "reads": 0,
           "likes": 0,
           "comments": 2
+        },
+        {
+          "reviewDate": "2026-12-30",
+          "impressions": 811,
+          "reads": 0,
+          "likes": 0,
+          "comments": 2
         }
       ]
     },
     {
       "key": "tt:2026-12-27:long",
       "platform": "今日头条",
-      "reviewDate": "2026-12-29",
+      "reviewDate": "2026-12-30",
       "publishDate": "2026-12-27",
       "publishTime": "22:58",
       "workType": "深度长文",
@@ -1451,7 +1605,7 @@
       "title": "裁员名单划掉58岁保洁，散会后下属一句话，说哭45岁女经理",
       "fullTitle": "裁员名单划掉58岁保洁，散会后下属一句话，说哭45岁女经理",
       "url": "https://www.toutiao.com/item/7723998392971493929/",
-      "impressions": 596,
+      "impressions": 826,
       "reads": 0,
       "likes": 0,
       "comments": 0,
@@ -1479,13 +1633,20 @@
           "reads": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "reviewDate": "2026-12-30",
+          "impressions": 826,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
     {
       "key": "tt:2026-12-26:micro",
       "platform": "今日头条",
-      "reviewDate": "2026-12-29",
+      "reviewDate": "2026-12-30",
       "publishDate": "2026-12-26",
       "publishTime": "21:29",
       "workType": "定制微头条",
@@ -1493,12 +1654,12 @@
       "title": "39岁被裁员后，孙鹏飞躲在父亲的早餐摊揉面……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "fullTitle": "39岁被裁员后，孙鹏飞躲在父亲的早餐摊揉面……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "url": "",
-      "impressions": 1642,
+      "impressions": 1847,
       "reads": 30,
       "likes": 2,
       "comments": 20,
-      "ctr": 1.83,
-      "status": "已发布 · 首发 · 创作活动（CTR 1.83%）",
+      "ctr": 1.62,
+      "status": "已发布 · 首发 · 创作活动（满 72h 归档）",
       "source": "table",
       "history": [
         {
@@ -1528,13 +1689,20 @@
           "reads": 30,
           "likes": 2,
           "comments": 20
+        },
+        {
+          "reviewDate": "2026-12-30",
+          "impressions": 1847,
+          "reads": 30,
+          "likes": 2,
+          "comments": 20
         }
       ]
     },
     {
       "key": "tt:2026-12-26:long",
       "platform": "今日头条",
-      "reviewDate": "2026-12-29",
+      "reviewDate": "2026-12-30",
       "publishDate": "2026-12-26",
       "publishTime": "21:27",
       "workType": "深度长文",
@@ -1542,12 +1710,12 @@
       "title": "39岁裁员卖包子不敢见同学，42岁夜班姐一句话让他破防",
       "fullTitle": "39岁裁员卖包子不敢见同学，42岁夜班姐一句话让他破防",
       "url": "https://www.toutiao.com/item/7723603876103963177/",
-      "impressions": 18,
+      "impressions": 22,
       "reads": 0,
       "likes": 0,
       "comments": 0,
       "ctr": 0,
-      "status": "已发布 · 首发",
+      "status": "已发布 · 首发（满 72h 归档）",
       "source": "table",
       "history": [
         {
@@ -1574,6 +1742,13 @@
         {
           "reviewDate": "2026-12-29",
           "impressions": 18,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "reviewDate": "2026-12-30",
+          "impressions": 22,
           "reads": 0,
           "likes": 0,
           "comments": 0
@@ -2451,13 +2626,85 @@
   ],
   "posts": [
     {
+      "id": "2026-12-30-今日头条",
+      "date": "2026-12-30",
+      "title": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
+      "platform": "今日头条",
+      "contentType": "热点故事",
+      "publishStatus": "已发布",
+      "engagementStatus": "待巡检",
+      "coverCopy": "面子这件厚棉袄脱一脱，风是冷一点，手脚倒能伸开了",
+      "url": "https://www.toutiao.com/item/7725082321828856374/",
+      "coverThumb": "assets/thumbs/2026-12-30--cover-alley-tricycle.jpg",
+      "hashtags": [
+        "人在什么情况下才能大彻大悟",
+        "冬日生活打卡季",
+        "记录我的2026",
+        "2026头条年度报告",
+        "老友"
+      ],
+      "linkedMaterials": [
+        "2026-12-30-坡上那摞滑下来的福字",
+        "2026-12-30-热点-多地取消大型跨年与人在什么情况下才能大彻大悟"
+      ],
+      "linkedReviews": [
+        "2026-12-30-今日头条复盘"
+      ],
+      "emotionTags": [
+        "体面焦虑",
+        "老友真相",
+        "夫妻共苦",
+        "大彻大悟",
+        "跨年寒潮",
+        "人间清醒",
+        "普通人烟火"
+      ],
+      "philosophers": [
+        "福柯",
+        "庄子",
+        "老子/道家",
+        "佛学·缘起",
+        "佛学·无常"
+      ],
+      "editorialVersion": "v4.0",
+      "editorialScore": 10,
+      "editorialNotes": [
+        "防撞车换重心：避开 12-26《卖包子》“姐弟说理”的切口，将戏剧冲突彻底聚焦到「两个都在硬撑的中年老友彼此以为对方过得好 + 寒风中陪推车的妻子一句脚磨出泡的委屈」；",
+        "前 3 行直接见锋刃与冷感：开篇砸出妻子冻得直跺脚的喊声“福字都颠散了”，紧扣十二月三十跨年寒潮傍晚、步行街被劝离、专绕三条黑巷子躲熟人的窒息现场；",
+        "三方活人对手戏拉满：补齐“表弟的摊”被当场喊破的尴尬、“你怕人笑话，我就不怕冷啊？”的哭腔、“工地压款半年+安全帽藏座位底下”的双向揭底，让“大彻大悟”从真实狼狈里长出来；",
+        "彻底去掉书袋（零福柯报菜名）：原稿使用福柯（第 3 次撞车），本篇完全去名化、去学术词，用“脑子里雇的看不见的裁判”“面子这件厚棉袄脱一脱”等大白话化骨（哲学占比 ~17%）；"
+      ],
+      "wordCount": 2910,
+      "metrics": {
+        "long": {
+          "impressions": 0,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0
+        },
+        "micro": {
+          "impressions": 0,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0,
+          "title": "“你表弟啥时候卖春联了？这货昨儿还是你赊回来的！”……（5 实体话题 + 开启配乐）"
+        },
+        "totalImpressions": 0,
+        "totalReads": 0,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
+    },
+    {
       "id": "2026-12-29-今日头条",
       "date": "2026-12-29",
       "title": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
       "platform": "今日头条",
       "contentType": "热点故事",
       "publishStatus": "已发布",
-      "engagementStatus": "待巡检",
+      "engagementStatus": "巡检中",
       "coverCopy": "棋盘是摊开的，可当年你手里并没有全局",
       "url": "https://www.toutiao.com/item/7724704853334753855/",
       "coverThumb": "assets/thumbs/2026-12-29--cover-chess-stone-table.jpg",
@@ -2473,7 +2720,8 @@
         "2026-12-29-热点-岁末复盘与坚持的微光"
       ],
       "linkedReviews": [
-        "2026-12-29-今日头条复盘"
+        "2026-12-29-今日头条复盘",
+        "2026-12-30-今日头条复盘"
       ],
       "emotionTags": [
         "老友冷暖",
@@ -2501,24 +2749,24 @@
       "wordCount": 3168,
       "metrics": {
         "long": {
-          "impressions": 0,
+          "impressions": 233,
           "reads": 0,
           "likes": 0,
           "comments": 0,
           "ctr": 0
         },
         "micro": {
-          "impressions": 0,
-          "reads": 0,
-          "likes": 0,
-          "comments": 0,
-          "ctr": 0,
+          "impressions": 1371,
+          "reads": 21,
+          "likes": 7,
+          "comments": 13,
+          "ctr": 1.53,
           "title": "“跟我干就保证挣钱？店关了，儿子离了……”（#冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此#）"
         },
-        "totalImpressions": 0,
-        "totalReads": 0,
-        "totalLikes": 0,
-        "totalComments": 0
+        "totalImpressions": 1604,
+        "totalReads": 21,
+        "totalLikes": 7,
+        "totalComments": 13
       }
     },
     {
@@ -2545,7 +2793,8 @@
       ],
       "linkedReviews": [
         "2026-12-28-今日头条复盘",
-        "2026-12-29-今日头条复盘"
+        "2026-12-29-今日头条复盘",
+        "2026-12-30-今日头条复盘"
       ],
       "emotionTags": [
         "夫妻冷暖",
@@ -2569,22 +2818,22 @@
       "wordCount": 2505,
       "metrics": {
         "long": {
-          "impressions": 315,
-          "reads": 0,
+          "impressions": 546,
+          "reads": 1,
           "likes": 0,
           "comments": 0,
-          "ctr": 0
+          "ctr": 0.18
         },
         "micro": {
-          "impressions": 7,
+          "impressions": 10,
           "reads": 0,
           "likes": 0,
           "comments": 0,
           "ctr": 0,
           "title": "“汤凉成这样，你这叫留饭？”……（#给自己一句话# #冬日生活打卡季# #记录我的2026# #2026头条年度报告#）"
         },
-        "totalImpressions": 322,
-        "totalReads": 0,
+        "totalImpressions": 556,
+        "totalReads": 1,
         "totalLikes": 0,
         "totalComments": 0
       }
@@ -2613,7 +2862,8 @@
       ],
       "linkedReviews": [
         "2026-12-27-今日头条复盘",
-        "2026-12-29-今日头条复盘"
+        "2026-12-29-今日头条复盘",
+        "2026-12-30-今日头条复盘"
       ],
       "emotionTags": [
         "职场委屈",
@@ -2641,21 +2891,21 @@
       "wordCount": 2485,
       "metrics": {
         "long": {
-          "impressions": 596,
+          "impressions": 826,
           "reads": 0,
           "likes": 0,
           "comments": 0,
           "ctr": 0
         },
         "micro": {
-          "impressions": 605,
+          "impressions": 811,
           "reads": 0,
           "likes": 0,
           "comments": 2,
           "ctr": 0,
           "title": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）"
         },
-        "totalImpressions": 1201,
+        "totalImpressions": 1637,
         "totalReads": 0,
         "totalLikes": 0,
         "totalComments": 2
@@ -2668,7 +2918,7 @@
       "platform": "今日头条",
       "contentType": "热点故事",
       "publishStatus": "已发布",
-      "engagementStatus": "巡检中",
+      "engagementStatus": "已完成",
       "coverCopy": "别拿别人嘴里的出息，量自己手上的裂口",
       "url": "https://www.toutiao.com/item/7723603876103963177/",
       "coverThumb": "assets/thumbs/2026-12-26--cover-steamer-dawn.jpg",
@@ -2685,7 +2935,8 @@
       ],
       "linkedReviews": [
         "2026-12-26-今日头条复盘",
-        "2026-12-29-今日头条复盘"
+        "2026-12-29-今日头条复盘",
+        "2026-12-30-今日头条复盘"
       ],
       "emotionTags": [
         "中年体面",
@@ -2714,21 +2965,21 @@
       "wordCount": 269,
       "metrics": {
         "long": {
-          "impressions": 18,
+          "impressions": 22,
           "reads": 0,
           "likes": 0,
           "comments": 0,
           "ctr": 0
         },
         "micro": {
-          "impressions": 1642,
+          "impressions": 1847,
           "reads": 30,
           "likes": 2,
           "comments": 20,
-          "ctr": 1.83,
+          "ctr": 1.62,
           "title": "39岁被裁员后，孙鹏飞躲在父亲的早餐摊揉面……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）"
         },
-        "totalImpressions": 1660,
+        "totalImpressions": 1869,
         "totalReads": 30,
         "totalLikes": 2,
         "totalComments": 20
@@ -4284,6 +4535,52 @@
   ],
   "materials": [
     {
+      "id": "2026-12-30-热点-多地取消大型跨年与人在什么情况下才能大彻大悟",
+      "title": "热点-多地取消大型跨年与人在什么情况下才能大彻大悟",
+      "sourceType": "社会热点",
+      "date": "2026-12-30",
+      "hotspotIndex": "P0-必做(92+)",
+      "status": "已选题",
+      "theme": "跨年寒潮、向内扎根与卸下面子的大彻大悟",
+      "summary": "2026年12月30日，广州、西安、郑州等多地官宣不办大型跨年活动叠加中东部跨年寒潮降温8-14℃，社会情绪从向外狂欢转向在家与亲友抱团取暖；同日15:18今日头条官方话题邀请小助手发送专属流量福利邀约 #人在什么情况下才能大彻大悟#，与《坡上那摞滑下来的福字》中两个中年老友在寒风陡坡上撕掉体面伪装的顿悟高度契合。",
+      "emotionTags": [
+        "跨年寒潮",
+        "人间清醒",
+        "大彻大悟",
+        "普通人烟火"
+      ],
+      "philosophers": [],
+      "linkedDrafts": [
+        "2026-12-30-今日头条"
+      ]
+    },
+    {
+      "id": "2026-12-30-坡上那摞滑下来的福字",
+      "title": "坡上那摞滑下来的福字",
+      "sourceType": "Muse AI原生",
+      "date": "2026-12-30",
+      "hotspotIndex": "P0-必做(90+)",
+      "status": "已选题",
+      "theme": "体面心与卸下伪装",
+      "summary": "2026年12月30日傍晚，去年关了农资店、又赊了一车春联福字却从步行街被劝离的陶国强，拉着妻子吴春霞偏绕三条背巷躲熟人；撞见借皮卡运旧柜子、偷偷把安全帽藏座位底下的初中同学蒋卫东。陶国强谎称替表弟看摊，被妻子红眼揭穿脚磨出泡，蒋卫东也坦白工地压款半年、本想找他借两万周转。三人在寒风里卸下假面，蒋卫东挽袖子帮推陡坡、稳稳按住滑下来的福字。原稿融合福柯规训/自我技术、庄子逍遥/老子无为与佛学缘起无常观。",
+      "emotionTags": [
+        "体面焦虑",
+        "老友真相",
+        "夫妻共苦",
+        "大彻大悟"
+      ],
+      "philosophers": [
+        "福柯",
+        "庄子",
+        "老子/道家",
+        "佛学·缘起",
+        "佛学·无常"
+      ],
+      "linkedDrafts": [
+        "2026-12-30-今日头条"
+      ]
+    },
+    {
       "id": "2026-12-29-石桌底下摸回的那枚车",
       "title": "石桌底下摸回的那枚车",
       "sourceType": "Muse AI原生",
@@ -5311,6 +5608,233 @@
     }
   ],
   "reviews": [
+    {
+      "id": "2026-12-30-今日头条复盘",
+      "date": "2026-12-30",
+      "platform": "今日头条",
+      "title": "[2026-12-30][今日头条] 近72小时数据巡检与优化复盘",
+      "impressions": 5644,
+      "readsFromRows": 52,
+      "impressionsFromRows": 5666,
+      "likes": 9,
+      "favorites": 0,
+      "comments": 35,
+      "interactionStatus": "已回复",
+      "conclusion": "1) 今日 12-30 双件套全自动直发并双双秒过审已发布：《撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防》（21:05 已发布，2,910 字 + 2 张 1280×720 电影感无字场景图，pgc_id: 7725082321828856374）与定制活动微头条（21:09 已发布，317 字 + 1 张坡上推车图 + 开启配乐 + 5 个官方实体话题 #冬日生活打卡季# #在头条看见彼此# #记录我的2026# #2026头条年度报告# #大彻大悟#，承接 12-30 15:18 官方专属流量福利邀约 #人在什么情况下才能大彻大悟#）；2) 12-29 退休老友微头条强势起量，不到 24h 获 1,371 展现 / 21 阅读 / 7 点赞 / 13 评论（CTR 1.53%）；12-26 卖包子微头条涨至 1,847 展现 / 30 阅读 / 2 赞 / 20 评论（满 72h 归档）；近 72h+ 核心作品（12-26~12-30，不含非自动短句）累计展现 5,644 / 阅读 52 / 点赞 9 / 评论 35；3) 今日新增系统通知获授【妙笔生花】专属勋章；通过 MCP 原生 fill + click 温暖回复 12-29 微头条 4 条高共鸣评论（安静学知识、云儿在等你、溪畔聆听流水者、芋泥泡芙），全部核验 code: 0、零同步转发短微头条。",
+      "actions": [
+        "验证「老友/中年体面 + 开启配乐 + 高热活动话题」三连击效应：12-29 微头条靠 #在头条看见彼此# + #冬日生活打卡季# + 开启配乐实现 24h 内 1,371 展现 / 21 阅读 / 7 赞 / 13 评论，远超未开配乐的 12-28（10 展现）。12-30 继续复刻并叠加官方邀约 #大彻大悟#，重点跟踪 24h 展现与评论爆发曲线。",
+        "持续深耕「中年真实选择 / 死撑面子 / 家人老友双向托举」母题：连续两篇爆评（12-26 20评、12-29 13评）都验证了头条 35–60 岁用户极爱在“没面子、后悔、怕拖累家人”的故事下倾诉自己的人生。",
+        "长文突破实验：明日（12-31 跨年夜）继续观察长文冷启动表现，尝试把长文开头进一步压缩成 1–2 行极短句对话炸场，并保持每日 1 篇高质量定制微头条持续拉高账号互动权重与篇均阅读。"
+      ],
+      "linkedPosts": [
+        "2026-12-30-今日头条",
+        "2026-12-29-今日头条",
+        "2026-12-28-今日头条",
+        "2026-12-27-今日头条",
+        "2026-12-26-今日头条"
+      ],
+      "snapshotCount": 11,
+      "snapshots": [
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-30",
+          "publishTime": "21:09",
+          "workType": "定制微头条",
+          "isNonAuto": false,
+          "title": "“你表弟啥时候卖春联了？这货昨儿还是你赊回来的！”……（5 实体话题 + 开启配乐）",
+          "fullTitle": "“你表弟啥时候卖春联了？这货昨儿还是你赊回来的！”……（5 实体话题 + 开启配乐）",
+          "url": "",
+          "impressions": 0,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已发布（秒过审） · 首发 · 创作活动",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-30",
+          "publishTime": "21:05",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
+          "fullTitle": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
+          "url": "https://www.toutiao.com/item/7725082321828856374/",
+          "impressions": 0,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已发布（秒过审） · 首发 · pgc_id: 7725082321828856374",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-29",
+          "publishTime": "20:43",
+          "workType": "定制微头条",
+          "isNonAuto": false,
+          "title": "“跟我干就保证挣钱？店关了，儿子离了……”",
+          "fullTitle": "“跟我干就保证挣钱？店关了，儿子离了……”",
+          "url": "",
+          "impressions": 1371,
+          "reads": 21,
+          "likes": 7,
+          "comments": 13,
+          "ctr": 1.53,
+          "status": "已发布 · 首发 · 创作活动（CTR 1.53% · 爆评起量）",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-29",
+          "publishTime": "20:40",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
+          "fullTitle": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
+          "url": "https://www.toutiao.com/item/7724704853334753855/",
+          "impressions": 233,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已发布 · 首发",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-28",
+          "publishTime": "20:47",
+          "workType": "定制微头条",
+          "isNonAuto": false,
+          "title": "“汤凉成这样，你这叫留饭？”……",
+          "fullTitle": "“汤凉成这样，你这叫留饭？”……",
+          "url": "",
+          "impressions": 10,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已发布 · 首发 · 创作活动",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-28",
+          "publishTime": "20:44",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "熬夜拿三年大单回家汤凉了，吵完看见丈夫后腰，她红了眼",
+          "fullTitle": "熬夜拿三年大单回家汤凉了，吵完看见丈夫后腰，她红了眼",
+          "url": "https://www.toutiao.com/item/7724334786730279466/",
+          "impressions": 546,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0.18,
+          "status": "已发布 · 首发",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-27",
+          "publishTime": "23:03",
+          "workType": "定制微头条",
+          "isNonAuto": false,
+          "title": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……",
+          "fullTitle": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……",
+          "url": "",
+          "impressions": 811,
+          "reads": 0,
+          "likes": 0,
+          "comments": 2,
+          "ctr": 0,
+          "status": "已发布 · 首发 · 创作活动",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-27",
+          "publishTime": "22:58",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "裁员名单划掉58岁保洁，散会后下属一句话，说哭45岁女经理",
+          "fullTitle": "裁员名单划掉58岁保洁，散会后下属一句话，说哭45岁女经理",
+          "url": "https://www.toutiao.com/item/7723998392971493929/",
+          "impressions": 826,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已发布 · 首发",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-27",
+          "publishTime": "13:13",
+          "workType": "短句微头条(非自动)",
+          "isNonAuto": true,
+          "title": "感谢分享这段真实又戳人的文字……",
+          "fullTitle": "感谢分享这段真实又戳人的文字……",
+          "url": "",
+          "impressions": 938,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0.11,
+          "status": "已发布（注：勿同步转发回复）",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-26",
+          "publishTime": "21:29",
+          "workType": "定制微头条",
+          "isNonAuto": false,
+          "title": "39岁被裁员后，孙鹏飞躲在父亲的早餐摊揉面……",
+          "fullTitle": "39岁被裁员后，孙鹏飞躲在父亲的早餐摊揉面……",
+          "url": "",
+          "impressions": 1847,
+          "reads": 30,
+          "likes": 2,
+          "comments": 20,
+          "ctr": 1.62,
+          "status": "已发布 · 首发 · 创作活动（满 72h 归档）",
+          "source": "table"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-30",
+          "publishDate": "2026-12-26",
+          "publishTime": "21:27",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "39岁裁员卖包子不敢见同学，42岁夜班姐一句话让他破防",
+          "fullTitle": "39岁裁员卖包子不敢见同学，42岁夜班姐一句话让他破防",
+          "url": "https://www.toutiao.com/item/7723603876103963177/",
+          "impressions": 22,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已发布 · 首发（满 72h 归档）",
+          "source": "table"
+        }
+      ]
+    },
     {
       "id": "2026-12-29-今日头条复盘",
       "date": "2026-12-29",
