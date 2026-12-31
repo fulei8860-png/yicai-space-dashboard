@@ -20,10 +20,10 @@
 
   <!-- Header -->
   <text x="28" y="36" fill="#D99B4E" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2">异彩空间 · 实时数据脉冲</text>
-  <text x="28" y="57" fill="#9BA1AE" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">活跃平台：今日头条（成长作者 · 创作第 24 天） · 统计区间 2026-12-02 ~ 2026-12-30</text>
+  <text x="28" y="57" fill="#9BA1AE" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">活跃平台：今日头条（成长作者 · 创作第 25 天） · 统计区间 2026-12-02 ~ 2026-12-31</text>
   <rect x="742" y="22" width="110" height="24" rx="12" fill="#5B9A8B" fill-opacity="0.18" stroke="#5B9A8B" stroke-opacity="0.5"/>
   <circle cx="758" cy="34" r="3.5" fill="#6FD1B8"/>
-  <text x="769" y="38" fill="#B8EDE0" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600">连续日更 19 天</text>
+  <text x="769" y="38" fill="#B8EDE0" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11" font-weight="600">连续日更 20 天</text>
 
   <!-- Divider -->
   <line x1="28" y1="74" x2="852" y2="74" stroke="#282C36" stroke-width="1"/>
@@ -31,36 +31,36 @@
   <!-- 4 KPI Columns -->
   <g transform="translate(28, 102)">
     <text x="0" y="0" fill="#8C93A2" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">累计已发布终稿</text>
-    <text x="0" y="34" fill="#F3EFE6" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">36</text>
-    <text x="0" y="56" fill="#5B9A8B" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">平台作品总计 54+ 条</text>
+    <text x="0" y="34" fill="#F3EFE6" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">37</text>
+    <text x="0" y="56" fill="#5B9A8B" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">平台作品总计 56+ 条</text>
   </g>
 
   <g transform="translate(158, 102)">
     <text x="0" y="0" fill="#8C93A2" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">去重追踪展现量</text>
-    <text x="0" y="34" fill="#D99B4E" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">26,907</text>
-    <text x="0" y="56" fill="#9BA1AE" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">29 篇头条作品去重</text>
+    <text x="0" y="34" fill="#D99B4E" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">31,096</text>
+    <text x="0" y="56" fill="#9BA1AE" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">31 篇头条作品去重</text>
   </g>
 
   <g transform="translate(308, 102)">
     <text x="0" y="0" fill="#8C93A2" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">累计评论互动</text>
-    <text x="0" y="34" fill="#E07A5F" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">107</text>
+    <text x="0" y="34" fill="#E07A5F" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">109</text>
     <text x="0" y="56" fill="#9BA1AE" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">最高单篇 36 条评论</text>
   </g>
 
   <g transform="translate(432, 102)">
     <text x="0" y="0" fill="#8C93A2" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">素材储备库</text>
-    <text x="0" y="34" fill="#F3EFE6" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">46</text>
-    <text x="0" y="56" fill="#9BA1AE" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">22 份巡检复盘</text>
+    <text x="0" y="34" fill="#F3EFE6" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">48</text>
+    <text x="0" y="56" fill="#9BA1AE" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">23 份巡检复盘</text>
   </g>
 
   <!-- Vertical separator -->
   <line x1="528" y1="90" x2="528" y2="180" stroke="#282C36" stroke-width="1"/>
 
   <!-- Mini Sparkline -->
-  <text x="545" y="102" fill="#8C93A2" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">近 10 期复盘展现量走势（最高 8,114）</text>
+  <text x="545" y="102" fill="#8C93A2" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">近 10 期复盘展现量走势（最高 7,742）</text>
   <line x1="545" y1="168" x2="845" y2="168" stroke="#2A2F3A" stroke-width="1"/>
-  <path d="M545.0,120.0 L578.3,130.2 L611.7,152.9 L645.0,149.1 L678.3,134.0 L711.7,134.4 L745.0,134.7 L778.3,128.8 L811.7,133.8 L845.0,134.6 L845.0,168.0 L545.0,168.0 Z" fill="url(#amberArea)"/>
-  <path d="M545.0,120.0 L578.3,130.2 L611.7,152.9 L645.0,149.1 L678.3,134.0 L711.7,134.4 L745.0,134.7 L778.3,128.8 L811.7,133.8 L845.0,134.6" fill="none" stroke="url(#amberLine)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-  <circle cx="545.0" cy="120.0" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="578.3" cy="130.2" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="611.7" cy="152.9" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="645.0" cy="149.1" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="678.3" cy="134.0" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="711.7" cy="134.4" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="745.0" cy="134.7" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="778.3" cy="128.8" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="811.7" cy="133.8" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="845.0" cy="134.6" r="4" fill="#D99B4E" stroke="#11141B" stroke-width="2"/>
-  <text x="545" y="184" fill="#767D8D" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10">12-21</text><text x="845" y="184" text-anchor="end" fill="#767D8D" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10">12-30</text>
+  <path d="M545.0,128.3 L578.3,152.1 L611.7,148.2 L645.0,132.4 L678.3,132.8 L711.7,133.1 L745.0,127.0 L778.3,132.1 L811.7,133.0 L845.0,120.0 L845.0,168.0 L545.0,168.0 Z" fill="url(#amberArea)"/>
+  <path d="M545.0,128.3 L578.3,152.1 L611.7,148.2 L645.0,132.4 L678.3,132.8 L711.7,133.1 L745.0,127.0 L778.3,132.1 L811.7,133.0 L845.0,120.0" fill="none" stroke="url(#amberLine)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="545.0" cy="128.3" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="578.3" cy="152.1" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="611.7" cy="148.2" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="645.0" cy="132.4" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="678.3" cy="132.8" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="711.7" cy="133.1" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="745.0" cy="127.0" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="778.3" cy="132.1" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="811.7" cy="133.0" r="2.2" fill="#F3EFE6" fill-opacity="0.65"/><circle cx="845.0" cy="120.0" r="4" fill="#D99B4E" stroke="#11141B" stroke-width="2"/>
+  <text x="545" y="184" fill="#767D8D" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10">12-22</text><text x="845" y="184" text-anchor="end" fill="#767D8D" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="10">12-31</text>
 </svg>
