@@ -339,8 +339,8 @@
               <h3 class="post-title">${esc(p.title)}</h3>
               <p class="post-copy">${esc(p.coverCopy || "—")}</p>
               <div class="post-metrics">
-                <span>展现 <strong>${m ? fmt(m.totalImpressions) : "—"}</strong></span>
-                <span>阅读 <strong>${m ? fmt(m.totalReads) : "—"}</strong></span>
+                <span>${m?.metricUnit === "观看" ? "观看" : m?.metricUnit === "知乎阅读" ? "阅读" : "展现"} <strong>${m ? fmt(m.totalImpressions) : "—"}</strong></span>
+                <span>${m?.metricUnit === "观看" ? "分享" : m?.metricUnit === "知乎阅读" ? "赞同" : "阅读"} <strong>${m ? fmt(m?.metricUnit === "观看" ? (m.shares || 0) : m?.metricUnit === "知乎阅读" ? m.totalLikes : m.totalReads) : "—"}</strong></span>
                 <span>评论 <strong class="${m?.totalComments >= 15 ? "accent-terra" : ""}">${m ? fmt(m.totalComments) : "—"}</strong></span>
               </div>
             </div>
@@ -366,7 +366,7 @@
               <td><span class="badge ${p.editorialVersion === "v4.0" ? "badge-terra" : "badge-muted"}">${esc(p.editorialVersion)}</span></td>
               <td class="title-cell">${esc(p.title)}</td>
               <td>${esc(p.publishStatus)}</td>
-              <td class="num">${m ? fmt(m.totalImpressions) : "—"}</td>
+              <td class="num">${m ? (m.metricUnit === "观看" ? `${fmt(m.totalReads)}观` : m.metricUnit === "知乎阅读" ? "—" : fmt(m.totalImpressions)) : "—"}</td>
               <td class="num">${m ? fmt(m.totalReads) : "—"}</td>
               <td class="num"><strong>${m ? fmt(m.totalComments) : "—"}</strong></td>
             </tr>`;
@@ -396,7 +396,27 @@
     $("#drawer-platform").textContent = `${p.platform} · ${p.date} · ${p.editorialVersion}`;
     const m = p.metrics;
     const metricsHtml = m
-      ? `<div class="drawer-section">
+      ? m.metricUnit === "观看"
+        ? `<div class="drawer-section">
+          <h4>历史巡检数据（小红书归档）</h4>
+          <div class="drawer-metrics-grid">
+            <div class="dm-box"><strong>${fmt(m.totalReads)}</strong><span>观看</span></div>
+            <div class="dm-box"><strong>${fmt(m.shares || 0)}</strong><span>主动分享</span></div>
+            <div class="dm-box"><strong>${fmt(m.totalLikes)}</strong><span>点赞</span></div>
+            <div class="dm-box"><strong>${fmt(m.totalComments)}</strong><span>评论</span></div>
+          </div>
+        </div>`
+        : m.metricUnit === "知乎阅读"
+          ? `<div class="drawer-section">
+          <h4>专栏文章数据（知乎历史复盘）</h4>
+          <div class="drawer-metrics-grid">
+            <div class="dm-box"><strong>${fmt(m.totalReads)}</strong><span>阅读</span></div>
+            <div class="dm-box"><strong>${fmt(m.totalLikes)}</strong><span>赞同</span></div>
+            <div class="dm-box"><strong>${fmt(m.totalComments)}</strong><span>评论</span></div>
+            <div class="dm-box"><strong>专栏</strong><span>发布形式</span></div>
+          </div>
+        </div>`
+          : `<div class="drawer-section">
           <h4>汇总数据表现（长文 + 同日定制微头条）</h4>
           <div class="drawer-metrics-grid">
             <div class="dm-box"><strong>${fmt(m.totalImpressions)}</strong><span>总展现</span></div>
@@ -407,7 +427,7 @@
           ${m.long ? `<p style="font-size:12px;color:var(--text-muted);margin:8px 0 0;">长文：展现 ${fmt(m.long.impressions)} / 阅读 ${fmt(m.long.reads)} / CTR ${m.long.ctr}%</p>` : ""}
           ${m.micro ? `<p style="font-size:12px;color:var(--text-muted);margin:4px 0 0;">微头条：展现 ${fmt(m.micro.impressions)} / 阅读 ${fmt(m.micro.reads)} / 评论 ${m.micro.comments} / CTR ${m.micro.ctr}%</p>` : ""}
         </div>`
-      : `<div class="drawer-section"><h4>数据反馈</h4><p style="font-size:12.5px;color:var(--text-muted);margin:0;">${p.platform === "今日头条" ? "尚未进入 72h 复盘表或刚发布待起量。" : "非当前活跃追踪平台（仅归档发布元数据与链接）。"}</p></div>`;
+      : `<div class="drawer-section"><h4>数据反馈</h4><p style="font-size:12.5px;color:var(--text-muted);margin:0;">${p.platform === "今日头条" ? "尚未产生单篇精确快照（部分早期复盘仅记录区间基准，如 12-08 对比区间 693–788、12-15 区间 311–837）或刚发布待起量。" : "暂无对应单篇巡检快照（仅归档发布元数据与链接）。"}</p></div>`;
 
     const notesHtml = p.editorialNotes?.length
       ? `<div class="drawer-section"><h4>总编把关改造点 ${p.editorialScore ? `（自评 ${p.editorialScore}/10）` : ""}</h4><ul class="drawer-notes">${p.editorialNotes.map((n) => `<li>${esc(n)}</li>`).join("")}</ul></div>`

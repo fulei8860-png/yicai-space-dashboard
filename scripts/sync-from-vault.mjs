@@ -205,11 +205,14 @@ function parseTableSnapshots(body, reviewDate) {
       const comments = toNum(getCol(/评论/));
       const status = cleanText(getCol(/状态|标记/));
 
-      const dm = timeStr.match(/(\d{2}-\d{2})(?:\s+(\d{2}:\d{2}))?/);
+      const dm = timeStr.match(/(?:(\d{4})-)?(\d{2}-\d{2})(?:\s+(\d{2}:\d{2}))?/);
       if (!dm) continue;
-      const year = reviewDate.slice(0, 4);
-      const pubDate = `${year}-${dm[1]}`;
-      const pubTime = dm[2] || "";
+      let year = dm[1] || reviewDate.slice(0, 4);
+      if (!dm[1] && dm[2] > reviewDate.slice(5, 10)) {
+        year = String(Number(year) - 1);
+      }
+      const pubDate = `${year}-${dm[2]}`;
+      const pubTime = dm[3] || "";
       const isMicro = /微头条|想法/.test(rawType);
       const isNonAuto =
         /非自动|历史遗留|短句|回复同步/.test(rawType + status) ||
@@ -257,18 +260,56 @@ function parseBulletSnapshots(body, reviewDate) {
     }
     if (sectionPlatform !== "今日头条") continue;
 
-    // Pattern: - **12-18 微头条《装修增项三万》**：展现 **3,468** · 阅读 **32** · 点赞 **3** · 评论 **8**
-    const m = line.match(
+    // Pattern 1: - **12-18 微头条《装修增项三万》**：展现 **3,468** · 阅读 **32** · 点赞 **3** · 评论 **8**
+    const m1 = line.match(
       /^-\s*\*\*(\d{2}-\d{2})\s+(微头条|长文|定制微头条)([^*\n]*)\*\*[：:]\s*展现\s*\**([\d,]+)\**[^\d]*(?:（[^）]*）)?[\s·|｜]*阅读\s*\**([\d,]+)\**(?:[\s·|｜]*点赞\s*\**([\d,]+)\**)?(?:[\s·|｜]*评论\s*\**([\d,]+)\**)?/
     );
-    if (!m) continue;
-    const pubDate = `${year}-${m[1]}`;
-    const workType = m[2].includes("微头条") ? "定制微头条" : "深度长文";
-    const title = cleanText(m[3]).replace(/^[《「“]+|[》」”]+$/g, "").trim();
-    const impressions = toNum(m[4]);
-    const reads = toNum(m[5]);
-    const likes = toNum(m[6] || 0);
-    const comments = toNum(m[7] || 0);
+    if (m1) {
+      let yr = year;
+      if (m1[1] > reviewDate.slice(5, 10)) yr = String(Number(yr) - 1);
+      const pubDate = `${yr}-${m1[1]}`;
+      const workType = m1[2].includes("微头条") ? "定制微头条" : "深度长文";
+      const title = cleanText(m1[3]).replace(/^[《「“]+|[》」”]+$/g, "").trim();
+      const impressions = toNum(m1[4]);
+      const reads = toNum(m1[5]);
+      const likes = toNum(m1[6] || 0);
+      const comments = toNum(m1[7] || 0);
+
+      items.push({
+        platform: "今日头条",
+        reviewDate,
+        publishDate: pubDate,
+        publishTime: "",
+        workType,
+        isNonAuto: false,
+        title,
+        fullTitle: title,
+        url: "",
+        impressions,
+        reads,
+        likes,
+        comments,
+        ctr: impressions > 0 ? Number(((reads / impressions) * 100).toFixed(2)) : 0,
+        status: line.includes("归档") ? "已归档" : "已发布",
+        source: "bullet",
+      });
+      continue;
+    }
+
+    // Pattern 2 (2026-12-15 format): - **12-14**《把人生算到86.4分：...》：展现 167｜阅读 1｜点赞 0｜评论 0
+    const m2 = line.match(
+      /^-\s*\*\*(\d{2}-\d{2})\*\*\s*(微头条|长文|定制微头条)?\s*《([^》\n]+)》\s*[：:]\s*展现\s*\**([\d,]+)\**(?:[\s·|｜,，]*阅读\s*\**([\d,]+)\**)?(?:[\s·|｜,，]*点赞\s*\**([\d,]+)\**)?(?:[\s·|｜,，]*评论\s*\**([\d,]+)\**)?/
+    );
+    if (!m2) continue;
+    let yr2 = year;
+    if (m2[1] > reviewDate.slice(5, 10)) yr2 = String(Number(yr2) - 1);
+    const pubDate = `${yr2}-${m2[1]}`;
+    const workType = (m2[2] || "").includes("微头条") ? "定制微头条" : "深度长文";
+    const title = cleanText(m2[3]).replace(/^[《「“]+|[》」”]+$/g, "").trim();
+    const impressions = toNum(m2[4]);
+    const reads = toNum(m2[5] || 0);
+    const likes = toNum(m2[6] || 0);
+    const comments = toNum(m2[7] || 0);
 
     items.push({
       platform: "今日头条",
@@ -288,6 +329,155 @@ function parseBulletSnapshots(body, reviewDate) {
       status: line.includes("归档") ? "已归档" : "已发布",
       source: "bullet",
     });
+  }
+  return items;
+}
+
+function parseLegacyProseSnapshots(data, body, reviewDate, platform, linked) {
+  // Handle early single-post patrol reviews (2026-12-06 ~ 2026-12-08) whose metrics live in prose / frontmatter
+  if (!linked || linked.length !== 1) return [];
+  if (!["今日头条", "小红书"].includes(platform)) return [];
+  const linkedId = linked[0];
+  const dm = linkedId.match(/^(\d{4}-\d{2}-\d{2})/);
+  if (!dm) return [];
+  const pubDate = dm[1];
+  const text = `${String(data["复盘结论"] || "")}\n${body}`;
+  const headlineReads = toNum(data["曝光阅读量"]);
+  const likes = toNum(data["点赞"]);
+  const favorites = toNum(data["收藏"]);
+  const comments = toNum(data["评论数"]);
+  const title = cleanText(String(data["标题"] || linkedId))
+    .replace(/^\[\d{4}-\d{2}-\d{2}\]\[[^\]]+\]\s*/, "")
+    .replace(/（(?:首轮|24h|48h)(?:巡检|复盘)[^）]*）\s*$/, "")
+    .trim();
+
+  if (platform === "今日头条") {
+    const imprM = text.match(/展现\s*\*{0,2}([\d,]+)\*{0,2}/);
+    const readM = text.match(/阅读\s*\*{0,2}([\d,]+)\*{0,2}/);
+    const impressions = imprM ? toNum(imprM[1]) : 0;
+    const reads = readM ? toNum(readM[1]) : headlineReads;
+    if (impressions === 0 && reads === 0 && likes === 0 && comments === 0) return [];
+    const likeM = text.match(/点赞\s*\*{0,2}([\d,]+)\*{0,2}/);
+    const cmtM = text.match(/评论\s*\*{0,2}([\d,]+)\*{0,2}/);
+    return [
+      {
+        platform: "今日头条",
+        reviewDate,
+        publishDate: pubDate,
+        publishTime: "",
+        workType: "深度长文",
+        isNonAuto: false,
+        title,
+        fullTitle: title,
+        url: "",
+        impressions,
+        reads,
+        likes: likeM ? toNum(likeM[1]) : likes,
+        comments: cmtM ? toNum(cmtM[1]) : comments,
+        ctr: impressions > 0 ? Number(((reads / impressions) * 100).toFixed(2)) : 0,
+        status: "已归档",
+        source: "legacy-prose",
+      },
+    ];
+  }
+
+  if (platform === "小红书") {
+    const viewM = text.match(/观看(?:量)?(?:由\s*\d+\s*升至|升至|\s*)\s*\*{0,2}([\d,]+)\*{0,2}/);
+    const views = Math.max(headlineReads, viewM ? toNum(viewM[1]) : 0);
+    const shareM = text.match(/(?:分享|主动分享)\s*\*{0,2}([\d,]+)\*{0,2}|([\d,]+)\s*次主动分享/);
+    const shares = shareM ? toNum(shareM[1] || shareM[2]) : 0;
+    if (views === 0 && likes === 0 && favorites === 0 && comments === 0 && shares === 0) return [];
+    return [
+      {
+        platform: "小红书",
+        reviewDate,
+        publishDate: pubDate,
+        publishTime: "",
+        workType: "图文笔记",
+        isNonAuto: false,
+        title,
+        fullTitle: title,
+        url: "",
+        impressions: views,
+        reads: views,
+        likes,
+        favorites,
+        shares,
+        comments,
+        ctr: 0,
+        status: text.includes("未通过") ? "未通过" : "已归档",
+        source: "legacy-prose",
+      },
+    ];
+  }
+  return [];
+}
+
+function parseZhihuSnapshots(body, reviewDate) {
+  const items = [];
+  const year = reviewDate.slice(0, 4);
+  const resolveYear = (mmdd) => (mmdd > reviewDate.slice(5, 10) ? String(Number(year) - 1) : year);
+  const lines = body.split(/\r?\n/);
+
+  for (const line of lines) {
+    // 1. Combined 2026-12-19 line: - **12-16 / 12-17 / 12-18 独立专栏文章**：均卡在 **1 阅读**
+    const multiM = line.match(/\*\*((?:\d{2}-\d{2}\s*\/\s*)+\d{2}-\d{2})\s+独立专栏文章\*\*[：:].*?(\d+)\s*阅读/);
+    if (multiM) {
+      const reads = toNum(multiM[2]);
+      for (const d of multiM[1].split("/").map((s) => s.trim())) {
+        items.push({ platform: "知乎", reviewDate, publishDate: `${resolveYear(d)}-${d}`, reads, likes: 0, comments: 0 });
+      }
+      continue;
+    }
+
+    // 2. Single bullet: - **12-21 专栏文章《...》**：**1 阅读** · **1 赞同** · **1 评论**
+    const singleM = line.match(/^-\s*\*\*(\d{2}-\d{2})\s+专栏文章[^*]*\*\*[：:]\s*\**([\d,]+)\s*阅读\**(?:[\s·|｜]*\**([\d,]+)\s*赞同\**)?(?:[\s·|｜]*\**([\d,]+)\s*评论\**)?/);
+    if (singleM) {
+      items.push({
+        platform: "知乎",
+        reviewDate,
+        publishDate: `${resolveYear(singleM[1])}-${singleM[1]}`,
+        reads: toNum(singleM[2]),
+        likes: toNum(singleM[3] || 0),
+        comments: toNum(singleM[4] || 0),
+      });
+      continue;
+    }
+
+    // 3. Prose mention in 2026-12-18 review: （如 12-13 文章 50 阅读 + 1 赞同...）
+    const proseM = line.match(/(\d{2}-\d{2})\s*文章\s*([\d,]+)\s*阅读(?:\s*\+\s*([\d,]+)\s*赞同)?/);
+    if (proseM) {
+      items.push({
+        platform: "知乎",
+        reviewDate,
+        publishDate: `${resolveYear(proseM[1])}-${proseM[1]}`,
+        reads: toNum(proseM[2]),
+        likes: toNum(proseM[3] || 0),
+        comments: 0,
+      });
+      continue;
+    }
+
+    // 4. Table row: | 12-22 19:51 | 专栏文章 | ... | 1 | 0 | 0 | ... |
+    if (line.trim().startsWith("|") && /\|\s*专栏文章\s*\|/.test(line)) {
+      const cells = line.trim().replace(/^\|/, "").replace(/\|$/, "").split("|").map((c) => c.trim());
+      const dm = (cells[0] || "").match(/(?:(\d{4})-)?(\d{2}-\d{2})/);
+      if (dm && cells.length >= 6) {
+        const reads = toNum(cells[3]);
+        const likes = toNum(cells[4]);
+        const comments = toNum(cells[5]);
+        if (cells[3] !== "—" && !/^草稿/.test(cells[1])) {
+          items.push({
+            platform: "知乎",
+            reviewDate,
+            publishDate: `${dm[1] || resolveYear(dm[2])}-${dm[2]}`,
+            reads,
+            likes,
+            comments,
+          });
+        }
+      }
+    }
   }
   return items;
 }
@@ -415,6 +605,8 @@ function main() {
   const revDir = path.join(VAULT_ROOT, "03-互动与复盘库");
   const reviews = [];
   const allWorkSnapshots = [];
+  const xhsSnapshots = [];
+  const zhihuSnapshots = [];
   let latestMeta = {
     creatorDay: 23,
     totalPlatformWorks: 52,
@@ -435,8 +627,18 @@ function main() {
 
     const tableRows = parseTableSnapshots(body, date);
     const bulletRows = tableRows.length > 0 ? [] : parseBulletSnapshots(body, date);
-    const rows = [...tableRows, ...bulletRows];
-    allWorkSnapshots.push(...rows);
+    const legacyRows =
+      tableRows.length === 0 && bulletRows.length === 0
+        ? parseLegacyProseSnapshots(data, body, date, platform, linked)
+        : [];
+    const rows = [...tableRows, ...bulletRows, ...legacyRows];
+    for (const r of rows) {
+      if (r.platform === "小红书") xhsSnapshots.push(r);
+      else allWorkSnapshots.push(r);
+    }
+    if (platform.includes("知乎")) {
+      zhihuSnapshots.push(...parseZhihuSnapshots(body, date));
+    }
 
     const meta = extractHighlightsFromReview(body);
     if (meta.creatorDay && meta.creatorDay > (latestMeta.creatorDay || 0)) latestMeta.creatorDay = meta.creatorDay;
@@ -550,6 +752,38 @@ function main() {
     }))
     .sort((a, b) => b.publishDate.localeCompare(a.publishDate) || (b.publishTime || "").localeCompare(a.publishTime || ""));
 
+  // Index best Xiaohongshu snapshot per publishDate
+  const xhsMap = new Map();
+  for (const snap of xhsSnapshots) {
+    const prev = xhsMap.get(snap.publishDate);
+    if (!prev) {
+      xhsMap.set(snap.publishDate, { ...snap });
+    } else {
+      prev.impressions = Math.max(prev.impressions, snap.impressions);
+      prev.reads = Math.max(prev.reads, snap.reads);
+      prev.likes = Math.max(prev.likes, snap.likes);
+      prev.favorites = Math.max(prev.favorites || 0, snap.favorites || 0);
+      prev.shares = Math.max(prev.shares || 0, snap.shares || 0);
+      prev.comments = Math.max(prev.comments, snap.comments);
+      if (snap.reviewDate >= prev.reviewDate) {
+        prev.reviewDate = snap.reviewDate;
+        if (snap.status) prev.status = snap.status;
+      }
+    }
+  }
+
+  const zhihuMap = new Map();
+  for (const snap of zhihuSnapshots) {
+    const prev = zhihuMap.get(snap.publishDate);
+    if (!prev) {
+      zhihuMap.set(snap.publishDate, { ...snap });
+    } else {
+      prev.reads = Math.max(prev.reads, snap.reads);
+      prev.likes = Math.max(prev.likes, snap.likes);
+      prev.comments = Math.max(prev.comments, snap.comments);
+    }
+  }
+
   // 3. Parse Publishing Drafts
   const pubDir = path.join(VAULT_ROOT, "02-发布终稿库");
   const posts = [];
@@ -579,7 +813,7 @@ function main() {
       }
     }
 
-    // Attach latest tracked metrics for Toutiao posts
+    // Attach latest tracked metrics for Toutiao & Xiaohongshu posts
     let metrics = null;
     if (platform === "今日头条") {
       const pubUrl = String(data["发布后链接"] || "");
@@ -616,6 +850,46 @@ function main() {
           totalReads: (matchedLong?.reads || 0) + (matchedMicro?.reads || 0),
           totalLikes: (matchedLong?.likes || 0) + (matchedMicro?.likes || 0),
           totalComments: (matchedLong?.comments || 0) + (matchedMicro?.comments || 0),
+        };
+      }
+    } else if (platform === "小红书") {
+      const snap = xhsMap.get(date);
+      if (snap) {
+        metrics = {
+          metricUnit: "观看",
+          long: {
+            impressions: snap.impressions,
+            reads: snap.reads,
+            likes: snap.likes,
+            comments: snap.comments,
+            shares: snap.shares || 0,
+            ctr: 0,
+          },
+          micro: null,
+          totalImpressions: snap.impressions,
+          totalReads: snap.reads,
+          totalLikes: snap.likes,
+          totalComments: snap.comments,
+          shares: snap.shares || 0,
+        };
+      }
+    } else if (platform === "知乎") {
+      const snap = zhihuMap.get(date);
+      if (snap) {
+        metrics = {
+          metricUnit: "知乎阅读",
+          long: {
+            impressions: 0,
+            reads: snap.reads,
+            likes: snap.likes,
+            comments: snap.comments,
+            ctr: 0,
+          },
+          micro: null,
+          totalImpressions: snap.reads,
+          totalReads: snap.reads,
+          totalLikes: snap.likes,
+          totalComments: snap.comments,
         };
       }
     }

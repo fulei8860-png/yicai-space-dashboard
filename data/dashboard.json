@@ -2,7 +2,7 @@
   "meta": {
     "brand": "异彩空间",
     "tagline": "西哲逻辑拆解 × 东方儒释道精神托举 · 强共鸣现实故事馆",
-    "generatedAt": "2027-01-01T15:57:27.896Z",
+    "generatedAt": "2027-01-01T16:10:56.709Z",
     "dataSource": "Obsidian + Google Drive 单一数据源",
     "dateRange": {
       "start": "2026-12-02",
@@ -47,13 +47,13 @@
     "failedDrafts": 1,
     "totalMaterials": 50,
     "totalReviews": 24,
-    "uniqueTrackedWorks": 35,
+    "uniqueTrackedWorks": 38,
     "nonAutoExcluded": 3,
-    "uniqueImpressions": 34414,
-    "uniqueReads": 200,
-    "uniqueLikes": 40,
-    "uniqueComments": 122,
-    "overallCtr": 0.58,
+    "uniqueImpressions": 32441,
+    "uniqueReads": 190,
+    "uniqueLikes": 33,
+    "uniqueComments": 109,
+    "overallCtr": 0.59,
     "latest72h": {
       "date": "2027-01-01",
       "impressions": 6656,
@@ -93,24 +93,24 @@
     },
     "formatComparison": {
       "micro": {
-        "count": 17,
-        "impressions": 21012,
-        "reads": 174,
-        "likes": 37,
-        "comments": 122,
-        "avgImpressions": 1400.8,
-        "avgComments": 8.13,
+        "count": 16,
+        "impressions": 18728,
+        "reads": 155,
+        "likes": 30,
+        "comments": 109,
+        "avgImpressions": 1248.53,
+        "avgComments": 7.27,
         "ctr": 0.83
       },
       "long": {
-        "count": 18,
-        "impressions": 13402,
-        "reads": 26,
+        "count": 22,
+        "impressions": 13713,
+        "reads": 35,
         "likes": 3,
         "comments": 0,
-        "avgImpressions": 837.63,
+        "avgImpressions": 653,
         "avgComments": 0,
-        "ctr": 0.19
+        "ctr": 0.26
       }
     },
     "abComparison": {
@@ -122,20 +122,20 @@
       },
       "v4Micro": {
         "count": 7,
-        "avgImpressions": 1560.29,
-        "avgReads": 12.86,
-        "avgComments": 7.57
+        "avgImpressions": 1234,
+        "avgReads": 10.14,
+        "avgComments": 5.71
       },
       "v3Long": {
-        "count": 9,
-        "avgImpressions": 950.11,
-        "avgReads": 1.89,
+        "count": 14,
+        "avgImpressions": 681.14,
+        "avgReads": 1.93,
         "avgComments": 0
       },
       "v4Long": {
         "count": 7,
-        "avgImpressions": 693,
-        "avgReads": 1.29,
+        "avgImpressions": 596.71,
+        "avgReads": 1.14,
         "avgComments": 0
       }
     }
@@ -843,7 +843,7 @@
       "date": "2026-12-07",
       "platform": "今日头条",
       "impressions": 0,
-      "reads": 0,
+      "reads": 6,
       "likes": 0,
       "comments": 0,
       "conclusion": "冷启动首日展现 30、阅读 6，点击率高达 20%，验证「职场热点痛点+深夜具象场景+年龄职业锚点」标题模型极有效；今日第二篇沿用「持续低电量+陆家嘴深夜+保洁阿姨」高点击结构。"
@@ -852,7 +852,7 @@
       "date": "2026-12-08",
       "platform": "今日头条",
       "impressions": 7,
-      "reads": 0,
+      "reads": 7,
       "likes": 0,
       "comments": 0,
       "conclusion": "① 发布48h展现52、阅读7、赞评0，点击率约13.5%优于新号均值；② “隐形内卷+38岁总监”切口精准；③ 后续可沿用具体年龄职业锚点+年度情绪热词的标题公式。"
@@ -861,7 +861,7 @@
       "date": "2026-12-15",
       "platform": "今日头条",
       "impressions": 2,
-      "reads": 0,
+      "reads": 2,
       "likes": 0,
       "comments": 0,
       "conclusion": "① 12-12至12-14三篇展现167-390、阅读0-1，暂无新增评论；② 对比12-06/12-08（展现700+、阅读7），抽象文艺标题在头条信息流CTR明显偏低；③ 下期坚持“具体身份+年底职场痛点+反差悬念”标题公式，并辅以配套微头条冷启动。"
@@ -1047,7 +1047,7 @@
           "id": "2026-12-06-小红书"
         }
       ],
-      "impressions": 0,
+      "impressions": 60,
       "comments": 0,
       "materials": 3
     },
@@ -1067,7 +1067,7 @@
           "id": "2026-12-07-小红书"
         }
       ],
-      "impressions": 0,
+      "impressions": 39,
       "comments": 0,
       "materials": 2
     },
@@ -1114,7 +1114,7 @@
           "id": "2026-12-12-知乎"
         }
       ],
-      "impressions": 0,
+      "impressions": 364,
       "comments": 0,
       "materials": 1
     },
@@ -1134,7 +1134,7 @@
           "id": "2026-12-13-知乎"
         }
       ],
-      "impressions": 0,
+      "impressions": 440,
       "comments": 0,
       "materials": 1
     },
@@ -1154,7 +1154,7 @@
           "id": "2026-12-14-知乎"
         }
       ],
-      "impressions": 0,
+      "impressions": 167,
       "comments": 0,
       "materials": 1
     },
@@ -1194,7 +1194,7 @@
           "id": "2026-12-16-知乎"
         }
       ],
-      "impressions": 1077,
+      "impressions": 1078,
       "comments": 0,
       "materials": 2
     },
@@ -1214,7 +1214,7 @@
           "id": "2026-12-17-知乎"
         }
       ],
-      "impressions": 3083,
+      "impressions": 3084,
       "comments": 20,
       "materials": 2
     },
@@ -1234,7 +1234,7 @@
           "id": "2026-12-18-知乎"
         }
       ],
-      "impressions": 4562,
+      "impressions": 4563,
       "comments": 8,
       "materials": 2
     },
@@ -1254,7 +1254,7 @@
           "id": "2026-12-19-知乎"
         }
       ],
-      "impressions": 854,
+      "impressions": 855,
       "comments": 0,
       "materials": 2
     },
@@ -1274,7 +1274,7 @@
           "id": "2026-12-20-知乎"
         }
       ],
-      "impressions": 981,
+      "impressions": 982,
       "comments": 1,
       "materials": 2
     },
@@ -1294,8 +1294,8 @@
           "id": "2026-12-21-知乎"
         }
       ],
-      "impressions": 597,
-      "comments": 0,
+      "impressions": 598,
+      "comments": 1,
       "materials": 2
     },
     {
@@ -1314,7 +1314,7 @@
           "id": "2026-12-22-知乎"
         }
       ],
-      "impressions": 3201,
+      "impressions": 3202,
       "comments": 4,
       "materials": 2
     },
@@ -1390,7 +1390,7 @@
           "id": "2026-12-27-今日头条"
         }
       ],
-      "impressions": 2139,
+      "impressions": 2185,
       "comments": 2,
       "materials": 2
     },
@@ -1404,7 +1404,7 @@
           "id": "2026-12-28-今日头条"
         }
       ],
-      "impressions": 825,
+      "impressions": 894,
       "comments": 0,
       "materials": 2
     },
@@ -1418,7 +1418,7 @@
           "id": "2026-12-29-今日头条"
         }
       ],
-      "impressions": 2115,
+      "impressions": 2226,
       "comments": 13,
       "materials": 2
     },
@@ -1432,7 +1432,7 @@
           "id": "2026-12-30-今日头条"
         }
       ],
-      "impressions": 2663,
+      "impressions": 2779,
       "comments": 2,
       "materials": 2
     },
@@ -1446,7 +1446,7 @@
           "id": "2026-12-31-今日头条"
         }
       ],
-      "impressions": 869,
+      "impressions": 18,
       "comments": 0,
       "materials": 2
     },
@@ -1472,62 +1472,6 @@
     }
   ],
   "trackedWorks": [
-    {
-      "key": "tt:2027-26-12:micro",
-      "platform": "今日头条",
-      "reviewDate": "2027-01-01",
-      "publishDate": "2027-26-12",
-      "publishTime": "",
-      "workType": "定制微头条",
-      "isNonAuto": false,
-      "title": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……（参考归档）",
-      "fullTitle": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……（参考归档）",
-      "url": "",
-      "impressions": 2449,
-      "reads": 22,
-      "likes": 8,
-      "comments": 13,
-      "ctr": 0.9,
-      "status": "已发布 · 已满 72h 归档",
-      "source": "table",
-      "history": [
-        {
-          "reviewDate": "2027-01-01",
-          "impressions": 9,
-          "reads": 2,
-          "likes": 0,
-          "comments": 0
-        }
-      ]
-    },
-    {
-      "key": "tt:2027-26-12:long",
-      "platform": "今日头条",
-      "reviewDate": "2027-01-01",
-      "publishDate": "2027-26-12",
-      "publishTime": "",
-      "workType": "深度长文",
-      "isNonAuto": false,
-      "title": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
-      "fullTitle": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
-      "url": "https://www.toutiao.com/item/7725441908339786281/",
-      "impressions": 869,
-      "reads": 1,
-      "likes": 0,
-      "comments": 0,
-      "ctr": 0.12,
-      "status": "已发布 · 首发",
-      "source": "table",
-      "history": [
-        {
-          "reviewDate": "2027-01-01",
-          "impressions": 9,
-          "reads": 0,
-          "likes": 0,
-          "comments": 0
-        }
-      ]
-    },
     {
       "key": "tt:2027-01-01:micro",
       "platform": "今日头条",
@@ -1587,7 +1531,7 @@
     {
       "key": "tt:2026-12-31:micro",
       "platform": "今日头条",
-      "reviewDate": "2026-12-31",
+      "reviewDate": "2027-01-01",
       "publishDate": "2026-12-31",
       "publishTime": "20:22",
       "workType": "定制微头条",
@@ -1595,12 +1539,12 @@
       "title": "“你娘家的事自己担，盐也自己找！”……（225 字 + 5 实体话题 + 开启配乐）",
       "fullTitle": "“你娘家的事自己担，盐也自己找！”……（225 字 + 5 实体话题 + 开启配乐）",
       "url": "",
-      "impressions": 0,
-      "reads": 0,
+      "impressions": 9,
+      "reads": 2,
       "likes": 0,
       "comments": 0,
-      "ctr": 0,
-      "status": "已发布（秒过审） · 首发 · gid: 1886094362587140",
+      "ctr": 22.22,
+      "status": "已发布 · 首发",
       "source": "table",
       "history": [
         {
@@ -1609,13 +1553,20 @@
           "reads": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "reviewDate": "2027-01-01",
+          "impressions": 9,
+          "reads": 2,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
     {
       "key": "tt:2026-12-31:long",
       "platform": "今日头条",
-      "reviewDate": "2026-12-31",
+      "reviewDate": "2027-01-01",
       "publishDate": "2026-12-31",
       "publishTime": "20:20",
       "workType": "深度长文",
@@ -1623,17 +1574,24 @@
       "title": "“你娘家的事自己担！”冷战三天，伴郎一句话说哭夫妻俩",
       "fullTitle": "“你娘家的事自己担！”冷战三天，伴郎一句话说哭夫妻俩",
       "url": "https://www.toutiao.com/item/7725441908339786281/",
-      "impressions": 0,
+      "impressions": 9,
       "reads": 0,
       "likes": 0,
       "comments": 0,
       "ctr": 0,
-      "status": "审核中 · 首发 · pgc_id: 7725441908339786281",
+      "status": "已发布 · 首发",
       "source": "table",
       "history": [
         {
           "reviewDate": "2026-12-31",
           "impressions": 0,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "reviewDate": "2027-01-01",
+          "impressions": 9,
           "reads": 0,
           "likes": 0,
           "comments": 0
@@ -1643,7 +1601,7 @@
     {
       "key": "tt:2026-12-30:micro",
       "platform": "今日头条",
-      "reviewDate": "2026-12-31",
+      "reviewDate": "2027-01-01",
       "publishDate": "2026-12-30",
       "publishTime": "21:09",
       "workType": "定制微头条",
@@ -1651,12 +1609,12 @@
       "title": "“你表弟啥时候卖春联了？这货昨儿还是你赊回来的！”……（5 实体话题 + 开启配乐）",
       "fullTitle": "“你表弟啥时候卖春联了？这货昨儿还是你赊回来的！”……（5 实体话题 + 开启配乐）",
       "url": "",
-      "impressions": 2399,
+      "impressions": 2449,
       "reads": 13,
       "likes": 3,
       "comments": 2,
-      "ctr": 0.54,
-      "status": "已发布 · 首发 · 创作活动（近 7 天展现冠军！）",
+      "ctr": 0.53,
+      "status": "已发布 · 首发 · 创作活动",
       "source": "table",
       "history": [
         {
@@ -1672,13 +1630,20 @@
           "reads": 13,
           "likes": 3,
           "comments": 2
+        },
+        {
+          "reviewDate": "2027-01-01",
+          "impressions": 2449,
+          "reads": 13,
+          "likes": 3,
+          "comments": 2
         }
       ]
     },
     {
       "key": "tt:2026-12-30:long",
       "platform": "今日头条",
-      "reviewDate": "2026-12-31",
+      "reviewDate": "2027-01-01",
       "publishDate": "2026-12-30",
       "publishTime": "21:05",
       "workType": "深度长文",
@@ -1686,7 +1651,7 @@
       "title": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
       "fullTitle": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
       "url": "https://www.toutiao.com/item/7725082321828856374/",
-      "impressions": 264,
+      "impressions": 330,
       "reads": 0,
       "likes": 0,
       "comments": 0,
@@ -1707,13 +1672,20 @@
           "reads": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "reviewDate": "2027-01-01",
+          "impressions": 330,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
     {
       "key": "tt:2026-12-29:micro",
       "platform": "今日头条",
-      "reviewDate": "2026-12-31",
+      "reviewDate": "2027-01-01",
       "publishDate": "2026-12-29",
       "publishTime": "20:43",
       "workType": "定制微头条",
@@ -1721,12 +1693,12 @@
       "title": "“跟我干就保证挣钱？店关了，儿子离了……”（#冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此#）",
       "fullTitle": "“跟我干就保证挣钱？店关了，儿子离了……”（#冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此#）",
       "url": "",
-      "impressions": 1618,
-      "reads": 21,
-      "likes": 7,
+      "impressions": 1669,
+      "reads": 22,
+      "likes": 8,
       "comments": 13,
-      "ctr": 1.3,
-      "status": "已发布 · 首发 · 创作活动（CTR 1.30% · 赞评双高）",
+      "ctr": 1.32,
+      "status": "已发布 · 首发 · 创作活动（点赞新高 · CTR 1.32%）",
       "source": "table",
       "history": [
         {
@@ -1749,13 +1721,20 @@
           "reads": 21,
           "likes": 7,
           "comments": 13
+        },
+        {
+          "reviewDate": "2027-01-01",
+          "impressions": 1669,
+          "reads": 22,
+          "likes": 8,
+          "comments": 13
         }
       ]
     },
     {
       "key": "tt:2026-12-29:long",
       "platform": "今日头条",
-      "reviewDate": "2026-12-31",
+      "reviewDate": "2027-01-01",
       "publishDate": "2026-12-29",
       "publishTime": "20:40",
       "workType": "深度长文",
@@ -1763,7 +1742,7 @@
       "title": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
       "fullTitle": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
       "url": "https://www.toutiao.com/item/7724704853334753855/",
-      "impressions": 497,
+      "impressions": 557,
       "reads": 0,
       "likes": 0,
       "comments": 0,
@@ -1791,13 +1770,20 @@
           "reads": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "reviewDate": "2027-01-01",
+          "impressions": 557,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
     {
       "key": "tt:2026-12-28:micro",
       "platform": "今日头条",
-      "reviewDate": "2026-12-31",
+      "reviewDate": "2027-01-01",
       "publishDate": "2026-12-28",
       "publishTime": "20:47",
       "workType": "定制微头条",
@@ -1805,7 +1791,7 @@
       "title": "“汤凉成这样，你这叫留饭？”……（#给自己一句话# #冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "fullTitle": "“汤凉成这样，你这叫留饭？”……（#给自己一句话# #冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "url": "",
-      "impressions": 16,
+      "impressions": 25,
       "reads": 0,
       "likes": 0,
       "comments": 0,
@@ -1840,13 +1826,20 @@
           "reads": 0,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "reviewDate": "2027-01-01",
+          "impressions": 25,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
     {
       "key": "tt:2026-12-28:long",
       "platform": "今日头条",
-      "reviewDate": "2026-12-31",
+      "reviewDate": "2027-01-01",
       "publishDate": "2026-12-28",
       "publishTime": "20:44",
       "workType": "深度长文",
@@ -1854,7 +1847,7 @@
       "title": "熬夜拿三年大单回家汤凉了，吵完看见丈夫后腰，她红了眼",
       "fullTitle": "熬夜拿三年大单回家汤凉了，吵完看见丈夫后腰，她红了眼",
       "url": "https://www.toutiao.com/item/7724334786730279466/",
-      "impressions": 809,
+      "impressions": 869,
       "reads": 1,
       "likes": 0,
       "comments": 0,
@@ -1889,13 +1882,20 @@
           "reads": 1,
           "likes": 0,
           "comments": 0
+        },
+        {
+          "reviewDate": "2027-01-01",
+          "impressions": 869,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0
         }
       ]
     },
     {
       "key": "tt:2026-12-27:micro",
       "platform": "今日头条",
-      "reviewDate": "2026-12-31",
+      "reviewDate": "2027-01-01",
       "publishDate": "2026-12-27",
       "publishTime": "23:03",
       "workType": "定制微头条",
@@ -1903,12 +1903,12 @@
       "title": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "fullTitle": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）",
       "url": "",
-      "impressions": 1053,
+      "impressions": 1099,
       "reads": 0,
       "likes": 0,
       "comments": 2,
       "ctr": 0,
-      "status": "已发布 · 首发 · 创作活动（满 72h 归档）",
+      "status": "已发布 · 已满 72h 归档",
       "source": "table",
       "history": [
         {
@@ -1942,6 +1942,13 @@
         {
           "reviewDate": "2026-12-31",
           "impressions": 1053,
+          "reads": 0,
+          "likes": 0,
+          "comments": 2
+        },
+        {
+          "reviewDate": "2027-01-01",
+          "impressions": 1099,
           "reads": 0,
           "likes": 0,
           "comments": 2
@@ -2990,6 +2997,153 @@
           "comments": 0
         }
       ]
+    },
+    {
+      "key": "tt:2026-12-14:long",
+      "platform": "今日头条",
+      "reviewDate": "2026-12-15",
+      "publishDate": "2026-12-14",
+      "publishTime": "",
+      "workType": "深度长文",
+      "isNonAuto": false,
+      "title": "把人生算到86.4分：表格没替你选，只是把害怕说得像理性",
+      "fullTitle": "把人生算到86.4分：表格没替你选，只是把害怕说得像理性",
+      "url": "",
+      "impressions": 167,
+      "reads": 1,
+      "likes": 0,
+      "comments": 0,
+      "ctr": 0.6,
+      "status": "已发布",
+      "source": "bullet",
+      "history": [
+        {
+          "reviewDate": "2026-12-15",
+          "impressions": 167,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "key": "tt:2026-12-13:long",
+      "platform": "今日头条",
+      "reviewDate": "2026-12-15",
+      "publishDate": "2026-12-13",
+      "publishTime": "",
+      "workType": "深度长文",
+      "isNonAuto": false,
+      "title": "对学生讲努力，对自己讲出身：高铁餐车里，那句没发出的评语",
+      "fullTitle": "对学生讲努力，对自己讲出身：高铁餐车里，那句没发出的评语",
+      "url": "",
+      "impressions": 390,
+      "reads": 0,
+      "likes": 0,
+      "comments": 0,
+      "ctr": 0,
+      "status": "已发布",
+      "source": "bullet",
+      "history": [
+        {
+          "reviewDate": "2026-12-15",
+          "impressions": 390,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "key": "tt:2026-12-12:long",
+      "platform": "今日头条",
+      "reviewDate": "2026-12-15",
+      "publishDate": "2026-12-12",
+      "publishTime": "",
+      "workType": "深度长文",
+      "isNonAuto": false,
+      "title": "拥抱停三秒，哭也要好看”：姿势对了，胃为什么还是空的",
+      "fullTitle": "拥抱停三秒，哭也要好看”：姿势对了，胃为什么还是空的",
+      "url": "",
+      "impressions": 364,
+      "reads": 1,
+      "likes": 0,
+      "comments": 0,
+      "ctr": 0.27,
+      "status": "已发布",
+      "source": "bullet",
+      "history": [
+        {
+          "reviewDate": "2026-12-15",
+          "impressions": 364,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "key": "tt:2026-12-07:long",
+      "platform": "今日头条",
+      "reviewDate": "2026-12-08",
+      "publishDate": "2026-12-07",
+      "publishTime": "",
+      "workType": "深度长文",
+      "isNonAuto": false,
+      "title": "不崩溃但持续低电量？陆家嘴深夜，她替保洁阿姨拖完一层楼",
+      "fullTitle": "不崩溃但持续低电量？陆家嘴深夜，她替保洁阿姨拖完一层楼",
+      "url": "",
+      "impressions": 12,
+      "reads": 1,
+      "likes": 0,
+      "comments": 0,
+      "ctr": 8.33,
+      "status": "已归档",
+      "source": "legacy-prose",
+      "history": [
+        {
+          "reviewDate": "2026-12-08",
+          "impressions": 12,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
+    },
+    {
+      "key": "tt:2026-12-06:long",
+      "platform": "今日头条",
+      "reviewDate": "2026-12-08",
+      "publishDate": "2026-12-06",
+      "publishTime": "",
+      "workType": "深度长文",
+      "isNonAuto": false,
+      "title": "告别“隐形内卷”：凌晨1点躲进便利店，38岁总监被一盆绿萝点醒",
+      "fullTitle": "告别“隐形内卷”：凌晨1点躲进便利店，38岁总监被一盆绿萝点醒",
+      "url": "",
+      "impressions": 52,
+      "reads": 7,
+      "likes": 0,
+      "comments": 0,
+      "ctr": 13.46,
+      "status": "已归档",
+      "source": "legacy-prose",
+      "history": [
+        {
+          "reviewDate": "2026-12-07",
+          "impressions": 30,
+          "reads": 6,
+          "likes": 0,
+          "comments": 0
+        },
+        {
+          "reviewDate": "2026-12-08",
+          "impressions": 52,
+          "reads": 7,
+          "likes": 0,
+          "comments": 0
+        }
+      ]
     }
   ],
   "posts": [
@@ -3164,22 +3318,22 @@
       "wordCount": 3398,
       "metrics": {
         "long": {
-          "impressions": 869,
-          "reads": 1,
-          "likes": 0,
-          "comments": 0,
-          "ctr": 0.12
-        },
-        "micro": {
-          "impressions": 0,
+          "impressions": 9,
           "reads": 0,
           "likes": 0,
           "comments": 0,
-          "ctr": 0,
+          "ctr": 0
+        },
+        "micro": {
+          "impressions": 9,
+          "reads": 2,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 22.22,
           "title": "“你娘家的事自己担，盐也自己找！”……（225 字 + 5 实体话题 + 开启配乐）"
         },
-        "totalImpressions": 869,
-        "totalReads": 1,
+        "totalImpressions": 18,
+        "totalReads": 2,
         "totalLikes": 0,
         "totalComments": 0
       }
@@ -3237,21 +3391,21 @@
       "wordCount": 2910,
       "metrics": {
         "long": {
-          "impressions": 264,
+          "impressions": 330,
           "reads": 0,
           "likes": 0,
           "comments": 0,
           "ctr": 0
         },
         "micro": {
-          "impressions": 2399,
+          "impressions": 2449,
           "reads": 13,
           "likes": 3,
           "comments": 2,
-          "ctr": 0.54,
+          "ctr": 0.53,
           "title": "“你表弟啥时候卖春联了？这货昨儿还是你赊回来的！”……（5 实体话题 + 开启配乐）"
         },
-        "totalImpressions": 2663,
+        "totalImpressions": 2779,
         "totalReads": 13,
         "totalLikes": 3,
         "totalComments": 2
@@ -3310,23 +3464,23 @@
       "wordCount": 3168,
       "metrics": {
         "long": {
-          "impressions": 497,
+          "impressions": 557,
           "reads": 0,
           "likes": 0,
           "comments": 0,
           "ctr": 0
         },
         "micro": {
-          "impressions": 1618,
-          "reads": 21,
-          "likes": 7,
+          "impressions": 1669,
+          "reads": 22,
+          "likes": 8,
           "comments": 13,
-          "ctr": 1.3,
+          "ctr": 1.32,
           "title": "“跟我干就保证挣钱？店关了，儿子离了……”（#冬日生活打卡季# #记录我的2026# #2026头条年度报告# #在头条看见彼此#）"
         },
-        "totalImpressions": 2115,
-        "totalReads": 21,
-        "totalLikes": 7,
+        "totalImpressions": 2226,
+        "totalReads": 22,
+        "totalLikes": 8,
         "totalComments": 13
       }
     },
@@ -3380,21 +3534,21 @@
       "wordCount": 2505,
       "metrics": {
         "long": {
-          "impressions": 809,
+          "impressions": 869,
           "reads": 1,
           "likes": 0,
           "comments": 0,
           "ctr": 0.12
         },
         "micro": {
-          "impressions": 16,
+          "impressions": 25,
           "reads": 0,
           "likes": 0,
           "comments": 0,
           "ctr": 0,
           "title": "“汤凉成这样，你这叫留饭？”……（#给自己一句话# #冬日生活打卡季# #记录我的2026# #2026头条年度报告#）"
         },
-        "totalImpressions": 825,
+        "totalImpressions": 894,
         "totalReads": 1,
         "totalLikes": 0,
         "totalComments": 0
@@ -3461,14 +3615,14 @@
           "ctr": 0
         },
         "micro": {
-          "impressions": 1053,
+          "impressions": 1099,
           "reads": 0,
           "likes": 0,
           "comments": 2,
           "ctr": 0,
           "title": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……（#冬日生活打卡季# #记录我的2026# #2026头条年度报告#）"
         },
-        "totalImpressions": 2139,
+        "totalImpressions": 2185,
         "totalReads": 0,
         "totalLikes": 0,
         "totalComments": 2
@@ -3907,7 +4061,21 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 202,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "知乎阅读",
+        "long": {
+          "impressions": 0,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 1,
+        "totalReads": 1,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-21-今日头条",
@@ -4009,7 +4177,21 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 188,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "知乎阅读",
+        "long": {
+          "impressions": 0,
+          "reads": 1,
+          "likes": 1,
+          "comments": 1,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 1,
+        "totalReads": 1,
+        "totalLikes": 1,
+        "totalComments": 1
+      }
     },
     {
       "id": "2026-12-20-今日头条",
@@ -4115,7 +4297,21 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 164,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "知乎阅读",
+        "long": {
+          "impressions": 0,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 1,
+        "totalReads": 1,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-19-今日头条",
@@ -4217,7 +4413,21 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 649,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "知乎阅读",
+        "long": {
+          "impressions": 0,
+          "reads": 1,
+          "likes": 1,
+          "comments": 0,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 1,
+        "totalReads": 1,
+        "totalLikes": 1,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-18-今日头条",
@@ -4322,7 +4532,21 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 710,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "知乎阅读",
+        "long": {
+          "impressions": 0,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 1,
+        "totalReads": 1,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-17-今日头条",
@@ -4432,7 +4656,21 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 592,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "知乎阅读",
+        "long": {
+          "impressions": 0,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 1,
+        "totalReads": 1,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-16-今日头条",
@@ -4507,7 +4745,21 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 2305,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "知乎阅读",
+        "long": {
+          "impressions": 0,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 1,
+        "totalReads": 1,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-15-今日头条",
@@ -4626,7 +4878,20 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 2340,
-      "metrics": null
+      "metrics": {
+        "long": {
+          "impressions": 167,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0.6
+        },
+        "micro": null,
+        "totalImpressions": 167,
+        "totalReads": 1,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-14-知乎",
@@ -4708,7 +4973,20 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 0,
-      "metrics": null
+      "metrics": {
+        "long": {
+          "impressions": 390,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 390,
+        "totalReads": 0,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-13-知乎",
@@ -4749,7 +5027,21 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 635,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "知乎阅读",
+        "long": {
+          "impressions": 0,
+          "reads": 50,
+          "likes": 1,
+          "comments": 0,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 50,
+        "totalReads": 50,
+        "totalLikes": 1,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-12-今日头条",
@@ -4790,7 +5082,20 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 499,
-      "metrics": null
+      "metrics": {
+        "long": {
+          "impressions": 364,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0.27
+        },
+        "micro": null,
+        "totalImpressions": 364,
+        "totalReads": 1,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-12-知乎",
@@ -4962,7 +5267,20 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 326,
-      "metrics": null
+      "metrics": {
+        "long": {
+          "impressions": 12,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 8.33
+        },
+        "micro": null,
+        "totalImpressions": 12,
+        "totalReads": 1,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-07-小红书",
@@ -5006,7 +5324,23 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 866,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "观看",
+        "long": {
+          "impressions": 27,
+          "reads": 27,
+          "likes": 0,
+          "comments": 0,
+          "shares": 0,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 27,
+        "totalReads": 27,
+        "totalLikes": 0,
+        "totalComments": 0,
+        "shares": 0
+      }
     },
     {
       "id": "2026-12-06-今日头条",
@@ -5049,7 +5383,20 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 287,
-      "metrics": null
+      "metrics": {
+        "long": {
+          "impressions": 52,
+          "reads": 7,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 13.46
+        },
+        "micro": null,
+        "totalImpressions": 52,
+        "totalReads": 7,
+        "totalLikes": 0,
+        "totalComments": 0
+      }
     },
     {
       "id": "2026-12-06-小红书",
@@ -5093,7 +5440,23 @@
       "editorialScore": null,
       "editorialNotes": [],
       "wordCount": 942,
-      "metrics": null
+      "metrics": {
+        "metricUnit": "观看",
+        "long": {
+          "impressions": 8,
+          "reads": 8,
+          "likes": 0,
+          "comments": 0,
+          "shares": 1,
+          "ctr": 0
+        },
+        "micro": null,
+        "totalImpressions": 8,
+        "totalReads": 8,
+        "totalLikes": 0,
+        "totalComments": 0,
+        "shares": 1
+      }
     }
   ],
   "materials": [
@@ -6331,8 +6694,8 @@
         {
           "platform": "今日头条",
           "reviewDate": "2027-01-01",
-          "publishDate": "2027-26-12",
-          "publishTime": "",
+          "publishDate": "2026-12-31",
+          "publishTime": "20:22",
           "workType": "定制微头条",
           "isNonAuto": false,
           "title": "“你娘家的事自己担，盐也自己找！”……",
@@ -6349,8 +6712,8 @@
         {
           "platform": "今日头条",
           "reviewDate": "2027-01-01",
-          "publishDate": "2027-26-12",
-          "publishTime": "",
+          "publishDate": "2026-12-31",
+          "publishTime": "20:20",
           "workType": "深度长文",
           "isNonAuto": false,
           "title": "“你娘家的事自己担！”冷战三天，伴郎一句话说哭夫妻俩",
@@ -6367,8 +6730,8 @@
         {
           "platform": "今日头条",
           "reviewDate": "2027-01-01",
-          "publishDate": "2027-26-12",
-          "publishTime": "",
+          "publishDate": "2026-12-30",
+          "publishTime": "21:09",
           "workType": "定制微头条",
           "isNonAuto": false,
           "title": "“你表弟啥时候卖春联了？这货昨儿还是你赊回来的！”……",
@@ -6385,8 +6748,8 @@
         {
           "platform": "今日头条",
           "reviewDate": "2027-01-01",
-          "publishDate": "2027-26-12",
-          "publishTime": "",
+          "publishDate": "2026-12-30",
+          "publishTime": "21:05",
           "workType": "深度长文",
           "isNonAuto": false,
           "title": "撒谎替表弟看摊，被妻子红眼揭穿，老友一句实话让他破防",
@@ -6403,8 +6766,8 @@
         {
           "platform": "今日头条",
           "reviewDate": "2027-01-01",
-          "publishDate": "2027-26-12",
-          "publishTime": "",
+          "publishDate": "2026-12-29",
+          "publishTime": "20:43",
           "workType": "定制微头条",
           "isNonAuto": false,
           "title": "“跟我干就保证挣钱？店关了，儿子离了……”",
@@ -6421,8 +6784,8 @@
         {
           "platform": "今日头条",
           "reviewDate": "2027-01-01",
-          "publishDate": "2027-26-12",
-          "publishTime": "",
+          "publishDate": "2026-12-29",
+          "publishTime": "20:40",
           "workType": "深度长文",
           "isNonAuto": false,
           "title": "悔恨28年没跟着合伙，棋摊上吵翻，老友一句话让他蹲地红眼",
@@ -6439,8 +6802,8 @@
         {
           "platform": "今日头条",
           "reviewDate": "2027-01-01",
-          "publishDate": "2027-26-12",
-          "publishTime": "",
+          "publishDate": "2026-12-28",
+          "publishTime": "20:47",
           "workType": "定制微头条",
           "isNonAuto": false,
           "title": "“汤凉成这样，你这叫留饭？”……",
@@ -6457,8 +6820,8 @@
         {
           "platform": "今日头条",
           "reviewDate": "2027-01-01",
-          "publishDate": "2027-26-12",
-          "publishTime": "",
+          "publishDate": "2026-12-28",
+          "publishTime": "20:44",
           "workType": "深度长文",
           "isNonAuto": false,
           "title": "熬夜拿三年大单回家汤凉了，吵完看见丈夫后腰，她红了眼",
@@ -6475,8 +6838,8 @@
         {
           "platform": "今日头条",
           "reviewDate": "2027-01-01",
-          "publishDate": "2027-26-12",
-          "publishTime": "",
+          "publishDate": "2026-12-27",
+          "publishTime": "23:03",
           "workType": "定制微头条",
           "isNonAuto": false,
           "title": "“霞姐，王姨的名字，真是你笔尖勾掉的？”……（参考归档）",
@@ -9027,8 +9390,8 @@
       "platform": "今日头条",
       "title": "[2026-12-15][今日头条] 近72h作品数据与CTR复盘（12-12至12-14）",
       "impressions": 2,
-      "readsFromRows": 0,
-      "impressionsFromRows": 0,
+      "readsFromRows": 2,
+      "impressionsFromRows": 921,
       "likes": 0,
       "favorites": 0,
       "comments": 0,
@@ -9040,8 +9403,63 @@
         "下期微调建议：继续保持“具体身份（35岁主管/38岁总监）+ 当下痛点（年底KPI/睡眠焦虑）+ 悬念结果”的头条标题公式，文末保留低门槛「今日一问」撬动首评。"
       ],
       "linkedPosts": [],
-      "snapshotCount": 0,
-      "snapshots": []
+      "snapshotCount": 3,
+      "snapshots": [
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-15",
+          "publishDate": "2026-12-14",
+          "publishTime": "",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "把人生算到86.4分：表格没替你选，只是把害怕说得像理性",
+          "fullTitle": "把人生算到86.4分：表格没替你选，只是把害怕说得像理性",
+          "url": "",
+          "impressions": 167,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0.6,
+          "status": "已发布",
+          "source": "bullet"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-15",
+          "publishDate": "2026-12-13",
+          "publishTime": "",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "对学生讲努力，对自己讲出身：高铁餐车里，那句没发出的评语",
+          "fullTitle": "对学生讲努力，对自己讲出身：高铁餐车里，那句没发出的评语",
+          "url": "",
+          "impressions": 390,
+          "reads": 0,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已发布",
+          "source": "bullet"
+        },
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-15",
+          "publishDate": "2026-12-12",
+          "publishTime": "",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "拥抱停三秒，哭也要好看”：姿势对了，胃为什么还是空的",
+          "fullTitle": "拥抱停三秒，哭也要好看”：姿势对了，胃为什么还是空的",
+          "url": "",
+          "impressions": 364,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 0.27,
+          "status": "已发布",
+          "source": "bullet"
+        }
+      ]
     },
     {
       "id": "2026-12-08-小红书-48h巡检",
@@ -9049,8 +9467,8 @@
       "platform": "小红书",
       "title": "[2026-12-08][小红书] 凌晨一点便利店，一盆绿萝治好了我的内耗（48h巡检｜异常提醒）",
       "impressions": 8,
-      "readsFromRows": 0,
-      "impressionsFromRows": 0,
+      "readsFromRows": 8,
+      "impressionsFromRows": 8,
       "likes": 0,
       "favorites": 0,
       "comments": 0,
@@ -9060,8 +9478,29 @@
       "linkedPosts": [
         "2026-12-06-小红书"
       ],
-      "snapshotCount": 0,
-      "snapshots": []
+      "snapshotCount": 1,
+      "snapshots": [
+        {
+          "platform": "小红书",
+          "reviewDate": "2026-12-08",
+          "publishDate": "2026-12-06",
+          "publishTime": "",
+          "workType": "图文笔记",
+          "isNonAuto": false,
+          "title": "凌晨一点便利店，一盆绿萝治好了我的内耗",
+          "fullTitle": "凌晨一点便利店，一盆绿萝治好了我的内耗",
+          "url": "",
+          "impressions": 8,
+          "reads": 8,
+          "likes": 0,
+          "favorites": 0,
+          "shares": 1,
+          "comments": 0,
+          "ctr": 0,
+          "status": "未通过",
+          "source": "legacy-prose"
+        }
+      ]
     },
     {
       "id": "2026-12-08-小红书-24h巡检",
@@ -9069,8 +9508,8 @@
       "platform": "小红书",
       "title": "[2026-12-08][小红书] 陆家嘴凌晨一点，替保洁阿姨拖完楼我哭了（24h巡检）",
       "impressions": 27,
-      "readsFromRows": 0,
-      "impressionsFromRows": 0,
+      "readsFromRows": 27,
+      "impressionsFromRows": 27,
       "likes": 0,
       "favorites": 0,
       "comments": 0,
@@ -9080,8 +9519,29 @@
       "linkedPosts": [
         "2026-12-07-小红书"
       ],
-      "snapshotCount": 0,
-      "snapshots": []
+      "snapshotCount": 1,
+      "snapshots": [
+        {
+          "platform": "小红书",
+          "reviewDate": "2026-12-08",
+          "publishDate": "2026-12-07",
+          "publishTime": "",
+          "workType": "图文笔记",
+          "isNonAuto": false,
+          "title": "陆家嘴凌晨一点，替保洁阿姨拖完楼我哭了",
+          "fullTitle": "陆家嘴凌晨一点，替保洁阿姨拖完楼我哭了",
+          "url": "",
+          "impressions": 27,
+          "reads": 27,
+          "likes": 0,
+          "favorites": 0,
+          "shares": 0,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已归档",
+          "source": "legacy-prose"
+        }
+      ]
     },
     {
       "id": "2026-12-08-今日头条-48h巡检",
@@ -9089,8 +9549,8 @@
       "platform": "今日头条",
       "title": "[2026-12-08][今日头条] 告别“隐形内卷”：凌晨1点躲进便利店，38岁总监被一盆绿萝点醒（48h巡检）",
       "impressions": 7,
-      "readsFromRows": 0,
-      "impressionsFromRows": 0,
+      "readsFromRows": 7,
+      "impressionsFromRows": 52,
       "likes": 0,
       "favorites": 0,
       "comments": 0,
@@ -9100,8 +9560,27 @@
       "linkedPosts": [
         "2026-12-06-今日头条"
       ],
-      "snapshotCount": 0,
-      "snapshots": []
+      "snapshotCount": 1,
+      "snapshots": [
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-08",
+          "publishDate": "2026-12-06",
+          "publishTime": "",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "告别“隐形内卷”：凌晨1点躲进便利店，38岁总监被一盆绿萝点醒",
+          "fullTitle": "告别“隐形内卷”：凌晨1点躲进便利店，38岁总监被一盆绿萝点醒",
+          "url": "",
+          "impressions": 52,
+          "reads": 7,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 13.46,
+          "status": "已归档",
+          "source": "legacy-prose"
+        }
+      ]
     },
     {
       "id": "2026-12-08-今日头条-24h巡检",
@@ -9109,8 +9588,8 @@
       "platform": "今日头条",
       "title": "[2026-12-08][今日头条] 不崩溃但持续低电量？陆家嘴深夜，她替保洁阿姨拖完一层楼（24h巡检）",
       "impressions": 1,
-      "readsFromRows": 0,
-      "impressionsFromRows": 0,
+      "readsFromRows": 1,
+      "impressionsFromRows": 12,
       "likes": 0,
       "favorites": 0,
       "comments": 0,
@@ -9120,8 +9599,27 @@
       "linkedPosts": [
         "2026-12-07-今日头条"
       ],
-      "snapshotCount": 0,
-      "snapshots": []
+      "snapshotCount": 1,
+      "snapshots": [
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-08",
+          "publishDate": "2026-12-07",
+          "publishTime": "",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "不崩溃但持续低电量？陆家嘴深夜，她替保洁阿姨拖完一层楼",
+          "fullTitle": "不崩溃但持续低电量？陆家嘴深夜，她替保洁阿姨拖完一层楼",
+          "url": "",
+          "impressions": 12,
+          "reads": 1,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 8.33,
+          "status": "已归档",
+          "source": "legacy-prose"
+        }
+      ]
     },
     {
       "id": "2026-12-07-小红书-24h巡检",
@@ -9129,8 +9627,8 @@
       "platform": "小红书",
       "title": "[2026-12-07][小红书] 凌晨一点便利店，一盆绿萝治好了我的内耗（24h复盘）",
       "impressions": 0,
-      "readsFromRows": 0,
-      "impressionsFromRows": 0,
+      "readsFromRows": 8,
+      "impressionsFromRows": 8,
       "likes": 0,
       "favorites": 0,
       "comments": 0,
@@ -9140,8 +9638,29 @@
       "linkedPosts": [
         "2026-12-06-小红书"
       ],
-      "snapshotCount": 0,
-      "snapshots": []
+      "snapshotCount": 1,
+      "snapshots": [
+        {
+          "platform": "小红书",
+          "reviewDate": "2026-12-07",
+          "publishDate": "2026-12-06",
+          "publishTime": "",
+          "workType": "图文笔记",
+          "isNonAuto": false,
+          "title": "凌晨一点便利店，一盆绿萝治好了我的内耗",
+          "fullTitle": "凌晨一点便利店，一盆绿萝治好了我的内耗",
+          "url": "",
+          "impressions": 8,
+          "reads": 8,
+          "likes": 0,
+          "favorites": 0,
+          "shares": 1,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已归档",
+          "source": "legacy-prose"
+        }
+      ]
     },
     {
       "id": "2026-12-07-今日头条-24h巡检",
@@ -9149,8 +9668,8 @@
       "platform": "今日头条",
       "title": "[2026-12-07][今日头条] 告别隐形内卷：凌晨1点躲进便利店，38岁总监被一盆绿萝点醒（24h复盘）",
       "impressions": 0,
-      "readsFromRows": 0,
-      "impressionsFromRows": 0,
+      "readsFromRows": 6,
+      "impressionsFromRows": 30,
       "likes": 0,
       "favorites": 0,
       "comments": 0,
@@ -9160,8 +9679,27 @@
       "linkedPosts": [
         "2026-12-06-今日头条"
       ],
-      "snapshotCount": 0,
-      "snapshots": []
+      "snapshotCount": 1,
+      "snapshots": [
+        {
+          "platform": "今日头条",
+          "reviewDate": "2026-12-07",
+          "publishDate": "2026-12-06",
+          "publishTime": "",
+          "workType": "深度长文",
+          "isNonAuto": false,
+          "title": "告别隐形内卷：凌晨1点躲进便利店，38岁总监被一盆绿萝点醒",
+          "fullTitle": "告别隐形内卷：凌晨1点躲进便利店，38岁总监被一盆绿萝点醒",
+          "url": "",
+          "impressions": 30,
+          "reads": 6,
+          "likes": 0,
+          "comments": 0,
+          "ctr": 20,
+          "status": "已归档",
+          "source": "legacy-prose"
+        }
+      ]
     },
     {
       "id": "2026-12-06-小红书-首轮巡检",
@@ -9169,8 +9707,8 @@
       "platform": "小红书",
       "title": "[2026-12-06][小红书] 凌晨一点便利店，一盆绿萝治好了我的内耗（首轮巡检）",
       "impressions": 0,
-      "readsFromRows": 0,
-      "impressionsFromRows": 0,
+      "readsFromRows": 1,
+      "impressionsFromRows": 1,
       "likes": 0,
       "favorites": 0,
       "comments": 0,
@@ -9180,8 +9718,29 @@
       "linkedPosts": [
         "2026-12-06-小红书"
       ],
-      "snapshotCount": 0,
-      "snapshots": []
+      "snapshotCount": 1,
+      "snapshots": [
+        {
+          "platform": "小红书",
+          "reviewDate": "2026-12-06",
+          "publishDate": "2026-12-06",
+          "publishTime": "",
+          "workType": "图文笔记",
+          "isNonAuto": false,
+          "title": "凌晨一点便利店，一盆绿萝治好了我的内耗",
+          "fullTitle": "凌晨一点便利店，一盆绿萝治好了我的内耗",
+          "url": "",
+          "impressions": 1,
+          "reads": 1,
+          "likes": 0,
+          "favorites": 0,
+          "shares": 0,
+          "comments": 0,
+          "ctr": 0,
+          "status": "已归档",
+          "source": "legacy-prose"
+        }
+      ]
     },
     {
       "id": "2026-12-06-今日头条-首轮巡检",
