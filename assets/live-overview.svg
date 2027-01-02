@@ -31,7 +31,7 @@
   <!-- 4 KPI Columns -->
   <g transform="translate(28, 102)">
     <text x="0" y="0" fill="#8C93A2" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11.5">累计已发布终稿</text>
-    <text x="0" y="34" fill="#F3EFE6" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">40</text>
+    <text x="0" y="34" fill="#F3EFE6" font-family="Georgia, PingFang SC, sans-serif" font-size="30" font-weight="700">41</text>
     <text x="0" y="56" fill="#5B9A8B" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="11">平台作品总计 56+ 条</text>
   </g>
 

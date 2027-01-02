@@ -2,7 +2,7 @@
   "meta": {
     "brand": "异彩空间",
     "tagline": "西哲逻辑拆解 × 东方儒释道精神托举 · 强共鸣现实故事馆",
-    "generatedAt": "2027-01-02T14:14:50.540Z",
+    "generatedAt": "2027-01-02T14:30:33.018Z",
     "dataSource": "Obsidian + Google Drive 单一数据源",
     "dateRange": {
       "start": "2026-12-02",
@@ -27,7 +27,7 @@
       "medals": [
         "妙笔生花"
       ],
-      "zhihuPeakScore": 1494,
+      "zhihuPeakScore": 1544,
       "totalBonusTraffic": 52,
       "activeStreakDays": 22,
       "totalPublishDays": 25,
@@ -42,8 +42,8 @@
     }
   },
   "kpis": {
-    "totalDrafts": 41,
-    "publishedDrafts": 40,
+    "totalDrafts": 42,
+    "publishedDrafts": 41,
     "failedDrafts": 1,
     "totalMaterials": 52,
     "totalReviews": 25,
@@ -64,7 +64,7 @@
     },
     "platformBreakdown": {
       "今日头条": 25,
-      "知乎": 13,
+      "知乎": 14,
       "小红书": 3
     },
     "topByComments": {
@@ -1529,6 +1529,12 @@
           "platform": "今日头条",
           "status": "已发布",
           "id": "2027-01-02-今日头条"
+        },
+        {
+          "title": "为什么我们掏空了自己，生活还是不肯给回音？——从校门口半块烤红薯，看加缪的荒谬与东方松手",
+          "platform": "知乎",
+          "status": "已发布",
+          "id": "2027-01-02-知乎"
         }
       ],
       "impressions": 0,
@@ -3397,6 +3403,53 @@
         "totalLikes": 0,
         "totalComments": 0
       }
+    },
+    {
+      "id": "2027-01-02-知乎",
+      "date": "2027-01-02",
+      "title": "为什么我们掏空了自己，生活还是不肯给回音？——从校门口半块烤红薯，看加缪的荒谬与东方松手",
+      "platform": "知乎",
+      "contentType": "长文故事",
+      "publishStatus": "已发布",
+      "engagementStatus": "待巡检",
+      "coverCopy": "日子没答应过每份付出都有回音，但人跟人还能先暖一下手",
+      "url": "https://zhuanlan.zhihu.com/p/2122819551217836717",
+      "coverThumb": "assets/thumbs/zhihu-ai:----2848x1600-seedream-school-gate-sweet-potato",
+      "hashtags": [
+        "哲学",
+        "亲情",
+        "家庭教育",
+        "精神内耗",
+        "自我和解"
+      ],
+      "linkedMaterials": [
+        "2027-01-02-校门口那半块烫手红薯",
+        "2027-01-02-热点-2027元旦不调休松弛感与一人一句今日感悟"
+      ],
+      "linkedReviews": [],
+      "emotionTags": [
+        "母子冲突",
+        "家长会委屈",
+        "补习焦虑",
+        "意义感",
+        "温暖和解",
+        "亲子理解",
+        "松弛感",
+        "今日感悟",
+        "低谷鼓励"
+      ],
+      "philosophers": [
+        "加缪",
+        "庄子",
+        "老子/道家",
+        "佛学·缘起",
+        "佛学·我执/空性"
+      ],
+      "editorialVersion": "v3.x",
+      "editorialScore": null,
+      "editorialNotes": [],
+      "wordCount": 2432,
+      "metrics": null
     },
     {
       "id": "2027-01-01-今日头条",
@@ -5755,7 +5808,8 @@
         "佛学·我执/空性"
       ],
       "linkedDrafts": [
-        "2027-01-02-今日头条"
+        "2027-01-02-今日头条",
+        "2027-01-02-知乎"
       ]
     },
     {
@@ -6945,6 +6999,7 @@
       ],
       "linkedPosts": [
         "2027-01-02-今日头条",
+        "2027-01-02-知乎",
         "2027-01-01-今日头条",
         "2026-12-31-今日头条",
         "2026-12-30-今日头条",
